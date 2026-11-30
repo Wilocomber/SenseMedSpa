@@ -2452,7 +2452,7 @@ async function handleReset() {
   if (!sb) { showPerfilError('reset-error','Error de conexión.'); return; }
   var email = document.getElementById('reset-email').value.trim();
   if (!email) { showPerfilError('reset-error','Ingresa tu correo.'); return; }
-  var r = await sb.auth.resetPasswordForEmail(email, {redirectTo: window.location.origin+'/perfil.html'});
+  var r = await sb.auth.resetPasswordForEmail(email, {redirectTo: window.location.origin+'/nueva-contrasena.html'});
   if (r.error) { showPerfilError('reset-error', r.error.message); }
   else { showPerfilMsg('reset-msg','Revisa tu correo para restablecer tu contraseña.'); }
 }

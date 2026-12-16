@@ -1,0 +1,41 @@
+/* Forma común de botones: rectángulo con esquinas levemente redondeadas,
+   igual que "Agendar Ahora" e "Ingresar" de la barra superior.
+   Se carga al final del <head> para ganar sobre los estilos de cada página. */
+.btn-agendar,
+.btn-ingresar,
+.btn-primary,
+.btn-cream,
+.btn-ghost-dark,
+.hero2-btn,
+.home-ubi-btn-ag,
+.home-ubi-btn-maps,
+.home-of-submit,
+.popup-btn,
+.perfil-submit,
+.perfil-google-btn,
+.perfil-wa-btn,
+.ref-submit,
+.gc-amount-btn,
+.ofertas-form button[type="submit"],
+.tienda-notify-form button {
+  border-radius: 4px !important;
+}
+
+/* Campos de texto de perfil y nueva contraseña: mismo contorno que el botón "Ingresar" */
+.perfil-field input,
+.perfil-field select,
+.perfil-field textarea,
+.gc-form input,
+.gc-form textarea {
+  border-radius: 4px !important;
+}
+
+/* Tarjeta de inicio de sesión / nueva contraseña: esquinas suaves, no tan redondeadas */
+.perfil-card {
+  border-radius: 18px !important;
+}
+
+/* Tarjetas de suscripción (Club Facial / Membresía): mismo redondeo que la tarjeta de inicio de sesión */
+.mem-card {
+  border-radius: 18px !important;
+}

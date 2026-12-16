@@ -1,0 +1,35 @@
+/* Tipografías locales de Théra MedSpa */
+
+/* Canela: títulos (reemplaza Cormorant Garamond).
+   Siempre Regular y recta: el mismo archivo cubre todos los pesos y también
+   el estilo itálico, así el navegador nunca la engrosa ni la inclina. */
+@font-face {
+  font-family: 'Canela';
+  src: url('/fuentes/FontsFree-Net-Canela-Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Canela';
+  src: url('/fuentes/FontsFree-Net-Canela-Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Albert Sans: texto (reemplaza DM Sans). Fuente variable, pesos 100–900. */
+@font-face {
+  font-family: 'Albert Sans';
+  src: url('/fuentes/AlbertSans-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Albert Sans';
+  src: url('/fuentes/AlbertSans-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

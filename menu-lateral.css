@@ -1,0 +1,388 @@
+/* Menú lateral: los links de la barra viven en un menú de hamburguesa
+   que se desliza desde la izquierda. Se carga al final del <head>
+   para que estas reglas ganen sobre los estilos de cada página. */
+
+/* Links de la barra: siempre dentro del menú */
+nav .nav-center { display: none; }
+
+/* Hamburguesa siempre visible, fija a la izquierda de la barra */
+nav .hamburger {
+  display: flex;
+  position: absolute;
+  left: 48px; top: 50%;
+  transform: translateY(-50%);
+}
+@media (max-width: 1024px) {
+  nav .hamburger { left: 16px; }
+}
+
+/* Panel lateral */
+.mobile-menu,
+.mobile-menu.open {
+  display: flex;
+  inset: 0 auto 0 0;
+  width: min(380px, 86vw);
+  z-index: 1100;
+  padding: 88px 40px 48px;
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.4s;
+  box-shadow: 8px 0 40px rgba(0, 0, 0, 0.25);
+}
+.mobile-menu.open {
+  transform: translateX(0);
+  visibility: visible;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+}
+.mobile-menu .close-menu { right: 24px; top: 22px; }
+
+/* Fondo oscuro detrás del panel (lo crea menu-lateral.js) */
+.menu-fondo {
+  position: fixed; inset: 0;
+  z-index: 1050;
+  background: rgba(20, 20, 8, 0.25);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.4s;
+}
+.mobile-menu.open ~ .menu-fondo { opacity: 1; pointer-events: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu, .mobile-menu.open, .menu-fondo { transition: none; }
+}
+
+/* Links de la izquierda en escritorio: Tratamientos, Tienda, Blog, Más.
+   "Más" abre el menú lateral. En móvil se reemplazan por la hamburguesa. */
+.nav-izq {
+  position: absolute; left: 48px; top: 0; bottom: 0;
+  display: flex; align-items: center; gap: 28px;
+  list-style: none; margin: 0; padding: 0;
+}
+.nav-izq > li > a,
+.nav-izq .nav-mas {
+  color: #ADAC90; font-family: 'Albert Sans', sans-serif;
+  font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase;
+  text-decoration: none; white-space: nowrap; font-weight: inherit;
+  background: none; border: none; padding: 0; cursor: pointer;
+  transition: color 0.2s;
+}
+.nav-izq > li > a:hover,
+.nav-izq > li.open > a,
+.nav-izq .nav-mas:hover { color: var(--cream); }
+.nav-izq > li {
+  position: relative; height: 100%;
+  display: flex; align-items: center;
+}
+.nav-izq > li > a { display: flex; align-items: center; gap: 4px; }
+.nav-izq > li.open .nav-chevron { transform: rotate(180deg); }
+
+@media (min-width: 1025px) {
+  nav .hamburger { display: none; }
+}
+@media (max-width: 1024px) {
+  .nav-izq { display: none; }
+}
+
+/* Móvil: ícono de "mi cuenta" sin contorno, igual que la bolsa de compras */
+@media (max-width: 1024px) {
+  nav .btn-mobile-perfil {
+    background: none; border: none; border-radius: 0;
+    padding: 6px; color: #ADAC90;
+  }
+  nav .btn-mobile-perfil:hover { background: none; color: var(--cream); }
+  nav .btn-mobile-perfil svg { width: 20px; height: 20px; stroke-width: 1.5; }
+}
+
+/* Desplegable de Tienda: se abre alineado a la izquierda del link */
+nav #dd-tienda { left: 0; right: auto; min-width: 200px; }
+
+/* Opciones del desplegable de Tienda: mismo hover que Tratamientos */
+nav #dd-tienda a { transition: color 0.2s; }
+nav #dd-tienda a:hover { background: none; color: #7C7B60; }
+
+/* Desplegable de Tratamientos: títulos de columna en una sola línea */
+nav #dd-tratamientos { width: auto; grid-template-columns: repeat(4, 190px); column-gap: 48px; }
+nav #dd-tratamientos .dropdown-col-title,
+nav #dd-tratamientos .dropdown-col a { white-space: nowrap; }
+nav #dd-tratamientos .dropdown-col-title { border-bottom: none; color: #25260F; }
+nav #dd-tratamientos .dropdown-col { border-right: none; padding: 0; }
+nav #dd-tratamientos .dropdown-col a:hover { color: #7C7B60; }
+nav #dd-tratamientos .dropdown-col a { font-size: 15px; }
+
+/* Títulos de grupo del desplegable de Tratamientos: son links a cada página */
+nav #dd-tratamientos .dropdown-col a.dropdown-col-title {
+  display: block; padding: 0 0 10px; margin-bottom: 14px;
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  font-weight: 500; line-height: normal; color: #25260F;
+}
+nav #dd-tratamientos .dropdown-col a.dropdown-col-title:hover { color: #7C7B60; }
+
+/* Menú lateral claro: fondo #ECE7DC, sin líneas, hover como en Tratamientos */
+.mobile-menu,
+.mobile-menu.open { background: #ECE7DC; }
+.mobile-menu a {
+  color: #25260F;
+  border-bottom: none;
+  transition: color 0.2s;
+}
+.mobile-menu a:hover { color: #7C7B60; padding-left: 0; }
+.mobile-menu .close-menu { color: #25260F; }
+
+/* Menú lateral: Tratamientos y Tienda se despliegan al apretarlos */
+.menu-grupo { width: 100%; }
+.menu-grupo-btn {
+  display: flex; align-items: center; justify-content: space-between;
+  width: 100%; padding: 13px 0;
+  background: none; border: none; cursor: pointer; text-align: left;
+  font-family: 'Albert Sans', sans-serif; font-size: 14px; font-weight: inherit;
+  letter-spacing: 1.4px; text-transform: uppercase; color: #25260F;
+  transition: color 0.2s;
+}
+.menu-grupo-btn:hover,
+.menu-grupo-btn[aria-expanded="true"] { color: #7C7B60; }
+.menu-chev { transition: transform 0.3s; flex-shrink: 0; }
+.menu-grupo-btn[aria-expanded="true"] .menu-chev { transform: rotate(180deg); }
+.menu-sub {
+  display: grid; grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+.menu-sub > div { overflow: hidden; }
+.menu-grupo-btn[aria-expanded="true"] + .menu-sub { grid-template-rows: 1fr; }
+.mobile-menu .menu-sub a.sub {
+  color: #25260F; font-size: 12px; letter-spacing: 1px;
+  padding: 8px 0 8px 16px;
+}
+.mobile-menu .menu-sub a.sub:hover { color: #7C7B60; padding-left: 16px; }
+.menu-sub > div > a.sub:last-child { margin-bottom: 8px; }
+
+/* Apariciones al bajar: efecto 5 de la galería (desenfoque y acercamiento).
+   El bloque y su fondo están siempre visibles; solo su contenido aparece. */
+.reveal,
+.reveal.visible { opacity: 1 !important; filter: none !important; transform: none !important; }
+.reveal > * {
+  opacity: 0;
+  filter: blur(10px);
+  transform: scale(1.06);
+  transition:
+    opacity 0.9s cubic-bezier(.22,1,.36,1),
+    filter 0.9s cubic-bezier(.22,1,.36,1),
+    transform 0.9s cubic-bezier(.22,1,.36,1);
+}
+.reveal.visible > * { opacity: 1; filter: none; transform: none; }
+@keyframes fadeUp { from { opacity: 0; } to { opacity: 1; } }
+@keyframes popupIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* Menú lateral ("Más" / ☰): aparece solo con fundido, sin deslizarse */
+.mobile-menu,
+.mobile-menu.open { transform: none; }
+.mobile-menu {
+  opacity: 0;
+  transition: opacity 0.4s ease, visibility 0s linear 0.4s;
+}
+.mobile-menu.open {
+  opacity: 1;
+  transition: opacity 0.4s ease, visibility 0s;
+}
+
+/* Menú lateral: efecto 5 de la galería (desenfoque y acercamiento) */
+.mobile-menu {
+  opacity: 0;
+  filter: blur(10px);
+  transform: scale(1.06);
+  transition:
+    opacity 0.9s cubic-bezier(.22,1,.36,1),
+    filter 0.9s cubic-bezier(.22,1,.36,1),
+    transform 0.9s cubic-bezier(.22,1,.36,1),
+    visibility 0s linear 0.9s;
+}
+.mobile-menu.open {
+  opacity: 1;
+  filter: none;
+  transform: none;
+  transition:
+    opacity 0.9s cubic-bezier(.22,1,.36,1),
+    filter 0.9s cubic-bezier(.22,1,.36,1),
+    transform 0.9s cubic-bezier(.22,1,.36,1),
+    visibility 0s;
+}
+/* El leve agrandado de las apariciones no genera scroll horizontal:
+   cada página ya tiene body { overflow-x: hidden }, que se aplica a la ventana. */
+
+/* Cursor personalizado: solo en dispositivos con mouse; en celular y tablet no se muestra */
+@media (hover: none), (pointer: coarse) {
+  .cursor, .cursor-ring { display: none !important; }
+  body { cursor: auto; }
+}
+
+/* Transición entre páginas (difuminado lento): el contenido se difumina al salir y se desdifumina al llegar */
+html.salida-pagina body > *:not(#navbar) {
+  transition: filter 0.9s ease, opacity 0.9s ease !important;
+  filter: blur(14px) !important;
+  opacity: 0 !important;
+}
+html.entrada-pagina body > *:not(#navbar) {
+  animation: thera-desdifuminar 1.1s cubic-bezier(.22,1,.36,1) backwards;
+}
+@keyframes thera-desdifuminar { from { filter: blur(14px); opacity: 0; } }
+/* Variante rápida (transición 1), usada al abrir un producto de la Tienda */
+html.transicion-rapida.salida-pagina body > *:not(#navbar) { transition: filter 0.45s ease, opacity 0.45s ease !important; }
+html.transicion-rapida.entrada-pagina body > *:not(#navbar) { animation-duration: 0.55s; }
+@media (prefers-reduced-motion: reduce) {
+  html.salida-pagina body > *:not(#navbar), html.entrada-pagina body > *:not(#navbar) { transition: none !important; animation: none; }
+}
+
+/* Pie de página: logo + Nosotros + Legal (3 columnas en escritorio) */
+@media (min-width: 1025px) {
+  footer .footer-top { grid-template-columns: 2fr 1fr 1fr; }
+  /* Redes sociales a la izquierda, derechos reservados a la derecha */
+  footer .footer-bottom { flex-direction: row-reverse; }
+}
+
+/* Pie de página: sin la línea entre las columnas y los derechos reservados */
+footer .footer-top { border-bottom: none; }
+
+/* Logo grande al final del pie de página: ocupa todo el ancho, respetando los márgenes del pie */
+footer .footer-logo-grande {
+  display: block;
+  width: 100%; height: auto;
+  margin-top: 64px;
+}
+
+/* Celular y tablet: primero las redes sociales y debajo los derechos reservados */
+@media (max-width: 1024px) {
+  footer .footer-bottom { flex-direction: column-reverse; gap: 28px; }
+  /* Columnas del pie una debajo de otra: logo, Nosotros, Legal */
+  footer .footer-top { grid-template-columns: 1fr; gap: 56px; }
+}
+
+/* Salto de línea solo en celular y tablet */
+@media (min-width: 1025px) {
+  .solo-movil { display: none; }
+}
+
+/* Barra superior sin sombra */
+nav#navbar, nav#navbar.scrolled { box-shadow: none !important; }
+
+/* Menú lateral: grupo fijo "Quiénes somos" (no desplegable) */
+.menu-seccion { width: 100%; margin-top: 24px; }
+.menu-seccion-titulo {
+  padding: 13px 0;
+  font-family: 'Albert Sans', sans-serif; font-size: 14px; font-weight: 500;
+  letter-spacing: 1.4px; text-transform: uppercase; color: #25260F;
+}
+.mobile-menu .menu-seccion a.sub {
+  display: block; color: #25260F; font-size: 14px; letter-spacing: 1.4px;
+  padding: 13px 0;
+}
+.mobile-menu .menu-seccion a.sub:hover { color: #7C7B60; padding-left: 0; }
+
+/* Título "Menú": a la misma altura que la X de cerrar */
+.mobile-menu .menu-titulo-principal {
+  position: absolute; top: 20px; left: 40px; width: auto;
+}
+
+/* Barra superior: fondo verde oscuro siempre, en todas las páginas y al hacer scroll */
+nav#navbar, nav#navbar.scrolled {
+  background: #25260F !important;
+  backdrop-filter: none !important;
+}
+
+/* Logo de la barra más grande */
+nav#navbar .nav-logo img { height: 45px !important; width: auto !important; }
+@media (max-width: 900px) {
+  nav#navbar .nav-logo img { height: 36px !important; }
+}
+
+/* Menú abierto: la página de fondo no se desplaza, solo el menú */
+html.menu-abierto, html.menu-abierto body { overflow: hidden !important; }
+.mobile-menu { overscroll-behavior: contain; }
+
+/* Menú: Tienda y FAQ son títulos de sección que llevan directo a su página */
+.mobile-menu a.menu-seccion-link {
+  display: block; padding: 13px 0;
+  font-family: 'Albert Sans', sans-serif; font-size: 14px; font-weight: 500;
+  letter-spacing: 1.4px; text-transform: uppercase; color: #25260F;
+}
+.mobile-menu a.menu-seccion-link:hover { color: #7C7B60; }
+
+/* Barra en pantallas grandes (desde 1310px): logo a la izquierda y los botones del menú al medio.
+   El espacio libre va del borde del logo (226px) al botón Agendar (100vw - 362px).
+   Los botones siempre quedan centrados en ese espacio (misma distancia al logo y a Agendar).
+   Al achicar la pantalla, cuando esa distancia llega a 48px (~1360px), la separación entre
+   botones baja de 35px a 22,5px (~1310px). Más angosto aparece la hamburguesa con el menú lateral. */
+@media (min-width: 1310px) {
+  nav#navbar .nav-logo { left: 48px; transform: translateY(-50%); }
+  nav#navbar .nav-izq {
+    left: 226px; right: 362px; transform: none;
+    box-sizing: border-box;
+    padding: 0 48px;
+    justify-content: center;
+    gap: clamp(22.5px, calc((100vw - 1220px) / 4), 35px);
+  }
+  nav#navbar .nav-izq > li > a { font-size: 14px; letter-spacing: 1.5px; }
+  /* El desplegable de Tratamientos se centra bajo los botones, para que no se salga de la pantalla */
+  nav#navbar .nav-izq > li#nav-tratamientos { position: static; }
+  nav#navbar #dd-tratamientos { left: 50%; transform: translate(-50%, 4px); }
+  nav#navbar #dd-tratamientos.open { transform: translate(-50%, 0); }
+}
+/* Pantallas medianas y celular: los botones no caben, se usan la hamburguesa y el menú lateral */
+@media (max-width: 1309px) {
+  nav#navbar .nav-izq { display: none; }
+  nav#navbar .hamburger { display: flex; }
+}
+
+/* Desplegables de Club Théra, Beneficios Théra y Experiencia Théra: mismo estilo que Tratamientos */
+nav#navbar .dd-grupo {
+  left: 0; transform: translateY(4px);
+  width: auto; min-width: 220px; padding: 28px 36px;
+}
+nav#navbar .dd-grupo.open { transform: translateY(0); }
+nav#navbar .dd-grupo .dropdown-col { padding: 0; border: none; }
+nav#navbar .dd-grupo .dropdown-col a { font-size: 15px; white-space: nowrap; }
+nav#navbar .dd-grupo .dropdown-col a:hover { color: #7C7B60; }
+
+/* Barra superior: sin flecha al lado de los títulos que tienen desplegable */
+nav#navbar .nav-izq .nav-chevron { display: none; }
+
+/* Menú lateral: títulos de los grupos y Tienda con el mismo grosor que las opciones desplegadas */
+.mobile-menu .menu-grupo-btn,
+.mobile-menu a.menu-seccion-link { font-weight: 300; }
+/* Tienda (enlace directo) con el mismo espaciado que los desplegables */
+.mobile-menu .menu-seccion { margin-top: 0; }
+
+/* Menú lateral: "Ver todo" (al final de Club Théra, Beneficios y Experiencia) un poco más separado */
+.mobile-menu .menu-sub a.sub.ver-todo { margin-top: 10px; }
+
+/* Menú lateral: opciones de cada desplegable del mismo tamaño que el nombre del grupo */
+.mobile-menu .menu-sub a.sub { font-size: 14px; letter-spacing: 1.4px; }
+
+/* Menú lateral: botones Agendar e Ingresar al final */
+.mobile-menu .menu-botones { display: flex; flex-direction: column; gap: 12px; margin-top: auto; padding-top: 32px; align-self: stretch; }
+.mobile-menu .menu-botones a { display: block; text-align: center; padding: 14px 22px; border-radius: 4px;
+  font-family: 'Albert Sans', sans-serif; font-size: 14px; font-weight: 400; letter-spacing: 1.5px;
+  text-transform: uppercase; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.mobile-menu .menu-btn-agendar { background: #25260F; color: #ECE7DC; border: 1px solid #25260F; }
+.mobile-menu .menu-btn-agendar:hover { background: #4A4C2C; border-color: #4A4C2C; }
+.mobile-menu .menu-btn-ingresar { background: transparent; color: #25260F; border: 1px solid rgba(37,38,15,0.35); }
+.mobile-menu .menu-btn-ingresar:hover { border-color: #25260F; color: #7C7B60; }
+
+/* Menú lateral: íconos de usuario y carrito al lado del título "Menú" */
+.mobile-menu .menu-titulo-principal { display: flex; align-items: center; gap: 20px; }
+.mobile-menu .menu-iconos { display: flex; align-items: center; gap: 14px; }
+.mobile-menu .menu-icono { display: flex; align-items: center; padding: 0; margin: 0; background: none; border: none;
+  color: #25260F; cursor: pointer; text-decoration: none; transition: color 0.2s; }
+.mobile-menu .menu-icono:hover { color: #7C7B60; }
+
+/* ===== Ocultos por ahora: botón Ingresar (y su ícono de perfil) y carrito de compra =====
+   Para volver a mostrarlos, borra este bloque. */
+nav .btn-ingresar,
+nav .btn-mobile-perfil,
+.mobile-menu .menu-btn-ingresar,
+.mobile-menu .menu-iconos { display: none !important; }
+
+/* ===== Ocultos por ahora: Club Théra y Beneficios en el menú (barra superior y menú lateral) =====
+   Para volver a mostrarlos, borra este bloque. */
+nav #nav-club,
+nav #nav-beneficios,
+.mobile-menu .menu-grupo:has(#menu-sub-club),
+.mobile-menu .menu-grupo:has(#menu-sub-beneficios) { display: none !important; }

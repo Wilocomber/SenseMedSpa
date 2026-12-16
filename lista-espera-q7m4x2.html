@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Página exclusiva del QR: no se enlaza desde ninguna otra página del sitio
+       y se pide a los buscadores que no la indexen ni sigan sus enlaces. -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Lista de espera — Théra MedSpa</title>
+  <link rel="icon" type="image/png" href="/img/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="/img/favicon-192.png?v=2">
+  <link href="/fuentes/fuentes.css?v=2" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #ECE7DC;
+      --obsidian: #25260F;
+      --gold-pale: #ADAC90;
+      --stone: #7C7B60;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      background: #5E6450;
+      color: var(--obsidian);
+      font-family: 'Albert Sans', sans-serif;
+      font-weight: 300;
+      display: flex; flex-direction: column; align-items: center;
+      padding: 56px 24px 32px;
+    }
+    /* Video de fondo fijo, sin sonido, en loop */
+    .fondo-video {
+      position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1;
+      object-fit: cover; pointer-events: none;
+      background: #5E6450 url('/img/lista-espera-fondo-poster.jpg') center / cover no-repeat;
+    }
+    .logo { display: block; height: 44px; width: auto; margin: 0 auto 40px; }
+    main {
+      width: 100%; max-width: 600px;
+      background: rgba(236, 231, 220, 0.8); border-radius: 11px;
+      padding: 48px 40px;
+    }
+    @media (max-width: 520px) { main { padding: 36px 22px; } }
+    .eyebrow {
+      font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--stone); margin-bottom: 18px; text-align: center;
+    }
+    h1 {
+      font-family: 'Canela', serif; font-weight: 400;
+      font-size: clamp(36px, 9vw, 52px); line-height: 1.1;
+      text-align: center; margin-bottom: 16px; color: var(--obsidian);
+    }
+    .intro {
+      font-size: 15px; line-height: 1.6; color: var(--stone);
+      text-align: center; margin-bottom: 48px;
+    }
+
+    .intro p + p { margin-top: 14px; }
+    .intro a { color: var(--obsidian); text-underline-offset: 3px; }
+    .intro strong { font-weight: 500; color: var(--obsidian); }
+
+    /* Campos: mismo estilo que la caja de Contáctanos del inicio */
+    .contacto-form { display: flex; flex-direction: column; gap: 20px; text-align: left; }
+    .contacto-campo { display: flex; flex-direction: column; gap: 8px; }
+    .contacto-campo span { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--obsidian); }
+    .contacto-campo input {
+      width: 100%; box-sizing: border-box; padding: 14px 16px;
+      background: transparent; border: 1px solid var(--obsidian); border-radius: 4px;
+      color: var(--obsidian); font-family: 'Albert Sans', sans-serif; font-size: 15px; font-weight: 300;
+      transition: border-color .2s; -webkit-appearance: none; appearance: none;
+    }
+    .contacto-campo input::placeholder { color: rgba(37,38,15,0.35); }
+    .contacto-campo input:focus { outline: none; border-color: var(--obsidian); box-shadow: 0 0 0 1px var(--obsidian); }
+    .contacto-enviar {
+      align-self: center; margin-top: 12px; padding: 16px 40px; border: none; border-radius: 4px; cursor: pointer;
+      background: var(--obsidian); color: var(--cream); font-family: 'Albert Sans', sans-serif; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase;
+      transition: background .2s;
+    }
+    .contacto-enviar:hover { background: #36381E; }
+    .contacto-enviar:disabled { opacity: .6; cursor: default; }
+
+    .nota { font-size: 12px; line-height: 1.5; color: var(--stone); text-align: center; }
+    .nota a { color: var(--obsidian); text-underline-offset: 3px; }
+    .error { font-size: 14px; color: #8a2b1f; text-align: center; min-height: 1em; }
+    .gracias { display: none; text-align: center; }
+    .gracias h2 { font-family: 'Canela', serif; font-weight: 400; font-size: 36px; margin-bottom: 12px; color: var(--obsidian); }
+    .gracias p { font-size: 15px; line-height: 1.6; color: var(--stone); }
+    .gracias a { color: var(--obsidian); }
+    footer { margin-top: auto; padding-top: 56px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream); }
+  </style>
+</head>
+<body>
+  <video class="fondo-video" autoplay muted loop playsinline disablepictureinpicture preload="auto" poster="/img/lista-espera-fondo-poster.jpg" aria-hidden="true">
+    <source src="/img/lista-espera-fondo.mp4" type="video/mp4">
+  </video>
+  <main>
+    <img class="logo" src="/img/logo-thera-grande.svg" alt="Théra MedSpa">
+    <div id="formulario">
+      <p class="eyebrow">Lista de espera</p>
+      <h1>Descuento exclusivo anticipado</h1>
+      <div class="intro">
+        <p class="saludo">¡Hola!</p>
+        <p>Muchas gracias por escanear.<br>Nos encantaría que formaras parte de Théra de manera anticipada. Es por eso que <strong>tenemos un descuento exclusivo para ti.</strong></p>
+        <p>Inscríbete en la lista de espera, síguenos en Instagram <a href="https://www.instagram.com/theramedspa" target="_blank" rel="noopener">@theramedspa</a> y accede a un <strong>15% de descuento</strong> en tu primera compra en Théra, válido durante el primer mes desde nuestra apertura.</p>
+      </div>
+
+      <form id="lista" class="contacto-form" novalidate>
+        <label class="contacto-campo"><span>Nombre y apellido</span><input type="text" name="nombre" autocomplete="name" required></label>
+        <label class="contacto-campo"><span>Instagram</span><input type="text" name="instagram" placeholder="@tuusuario" autocapitalize="off" autocorrect="off" spellcheck="false" required></label>
+        <label class="contacto-campo"><span>Correo</span><input type="email" name="correo" autocomplete="email" placeholder="tu@correo.cl" required></label>
+        <p class="error" id="error" role="alert"></p>
+        <button type="submit" class="contacto-enviar">Unirme a la lista</button>
+        <p class="nota">Promoción válida para tu primera compra en Théra, durante el primer mes desde la apertura.<br>
+          Revisa los términos de la promoción <a id="terminos" href="/terminos-lista-espera-q7m4x2.html">aquí</a>.</p>
+      </form>
+    </div>
+
+    <div class="gracias" id="gracias">
+      <h2>¡Ya estás en la lista!</h2>
+      <p>Gracias por inscribirte. Te avisaremos por correo antes de la apertura.<br>
+        No olvides seguirnos en Instagram <a href="https://www.instagram.com/theramedspa" target="_blank" rel="noopener">@theramedspa</a> para acceder a tu 15% de descuento.</p>
+    </div>
+  </main>
+
+  <footer>Théra MedSpa</footer>
+
+  <script>
+    // ── KLAVIYO ─────────────────────────────────────────────────────────────
+    // Pega aquí los dos datos de la cuenta de Klaviyo de Théra:
+    //  · KLAVIYO_CLAVE_PUBLICA: Configuración → Claves API → "Clave API pública / Site ID" (6 caracteres).
+    //  · KLAVIYO_LISTA: Listas y segmentos → la lista → Configuración → "ID de la lista" (6 caracteres).
+    // Ambos son públicos: está bien que vayan en la página. Nunca pegues aquí una clave privada (empieza con "pk_").
+    const KLAVIYO_CLAVE_PUBLICA = 'TLLwPZ';
+    const KLAVIYO_LISTA = 'Xg5PCg';
+    const KLAVIYO_REVISION = '2025-01-15';
+
+    const form = document.getElementById('lista');
+    const error = document.getElementById('error');
+    const boton = form.querySelector('.contacto-enviar');
+
+    function klaviyo(ruta, datos) {
+      return fetch('https://a.klaviyo.com/client/' + ruta + '/?company_id=' + encodeURIComponent(KLAVIYO_CLAVE_PUBLICA), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/vnd.api+json', 'revision': KLAVIYO_REVISION },
+        body: JSON.stringify({ data: datos }),
+      });
+    }
+
+    // Instagram: el @ aparece solo al tocar el campo y no se puede borrar.
+    const campoIG = form.elements.instagram;
+    function fijarArroba() {
+      const limpio = campoIG.value.replace(/@/g, '').replace(/\s+/g, '');
+      const nuevo = '@' + limpio;
+      if (campoIG.value !== nuevo) {
+        const pos = campoIG.selectionStart;
+        const antes = campoIG.value.length;
+        campoIG.value = nuevo;
+        const p = Math.max(1, (pos ?? nuevo.length) + (nuevo.length - antes));
+        campoIG.setSelectionRange(p, p);
+      }
+    }
+    campoIG.addEventListener('focus', () => {
+      if (!campoIG.value) campoIG.value = '@';
+      requestAnimationFrame(() => { const n = campoIG.value.length; campoIG.setSelectionRange(n, n); });
+    });
+    campoIG.addEventListener('input', fijarArroba);
+    campoIG.addEventListener('keydown', (e) => {
+      // Evita borrar el @ con la tecla de retroceso o seleccionándolo
+      if ((e.key === 'Backspace' && campoIG.selectionStart <= 1 && campoIG.selectionEnd <= 1) ||
+          (e.key === 'Delete' && campoIG.selectionStart === 0 && campoIG.selectionEnd === 0)) e.preventDefault();
+      if (e.key === 'Home' || e.key === 'ArrowLeft' && campoIG.selectionStart <= 1) {
+        if (!e.shiftKey) { e.preventDefault(); campoIG.setSelectionRange(1, 1); }
+      }
+    });
+    campoIG.addEventListener('blur', () => { if (campoIG.value === '@') campoIG.value = ''; });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(form));
+      const nombre = d.nombre.trim().replace(/\s+/g, ' ');
+      const instagram = d.instagram.trim().replace(/^@+/, '').replace(/\s+/g, '');
+      const correo = d.correo.trim().toLowerCase();
+      if (!nombre || !instagram || !correo) {
+        error.textContent = 'Completa nombre, Instagram y correo.';
+        return;
+      }
+      if (!form.correo.checkValidity()) {
+        error.textContent = 'Revisa el correo.';
+        return;
+      }
+      error.textContent = '';
+      boton.disabled = true;
+      boton.textContent = 'Enviando…';
+
+      const partes = nombre.split(' ');
+      const perfil = {
+        email: correo,
+        first_name: partes[0],
+        last_name: partes.slice(1).join(' ') || undefined,
+        properties: { instagram: '@' + instagram, origen: 'QR lista de espera' },
+      };
+
+      try {
+        // 1) Guarda nombre, apellido e Instagram en el perfil.
+        await klaviyo('profiles', { type: 'profile', attributes: perfil }).catch(() => {});
+        // 2) Inscribe el correo en la lista de espera.
+        const r = await klaviyo('subscriptions', {
+          type: 'subscription',
+          attributes: {
+            custom_source: 'QR lista de espera',
+            profile: { data: { type: 'profile', attributes: perfil } },
+          },
+          relationships: { list: { data: { type: 'list', id: KLAVIYO_LISTA } } },
+        });
+        if (!r.ok) throw new Error('Klaviyo respondió ' + r.status);
+        document.getElementById('formulario').style.display = 'none';
+        document.getElementById('gracias').style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (err) {
+        console.error(err);
+        error.textContent = 'No pudimos inscribirte. Revisa tu conexión e inténtalo de nuevo.';
+        boton.disabled = false;
+        boton.textContent = 'Unirme a la lista';
+      }
+    });
+  </script>
+</body>
+</html>

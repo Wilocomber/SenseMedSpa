@@ -6,7 +6,7 @@
   <title>Medicina Estética en Las Condes — Théra MedSpa</title>
   <link rel="icon" type="image/png" href="/img/favicon.png?v=2">
   <link rel="apple-touch-icon" href="/img/favicon-192.png?v=2">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="/fuentes/fuentes.css?v=2" rel="stylesheet">
   <style>
 
   :root {
@@ -18,7 +18,7 @@
     --gold: #7C7B60;
     --gold-pale: #ADAC90;
     --cream: #ECE7DC;
-    --white: #FAFAF8;
+    --white: #FBFBFB;
     --border: rgba(37,38,15,0.18);
   }
 
@@ -29,7 +29,7 @@
   body {
     background: var(--cream);
     color: var(--obsidian);
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-weight: 300;
     overflow-x: hidden;
   }
@@ -69,7 +69,6 @@
     overflow: visible;
   }
   nav.scrolled {
-    height: 62px;
     box-shadow: 0 2px 24px rgba(0,0,0,0.25);
     background: rgba(37,38,15,0.97);
     backdrop-filter: blur(14px);
@@ -77,10 +76,12 @@
   .nav-logo {
     display: flex; align-items: center; gap: 14px;
     text-decoration: none; color: var(--cream); flex-shrink: 0;
+    position: absolute; left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
   }
   .nav-center {
     display: flex; align-items: center; gap: 28px;
-    list-style: none; margin: 0 0 0 32px; padding: 0;
+    list-style: none; margin: 0; padding: 0;
     height: 76px;
   }
   .nav-center > li {
@@ -117,16 +118,11 @@
     text-decoration: none; transition: all 0.2s; white-space: nowrap;
   }
   .btn-ingresar:hover { border-color: var(--cream); color: var(--cream); }
-  .nav-cart-btn {
-    color: #ADAC90; background: none; border: none; cursor: pointer;
-    display: flex; align-items: center; padding: 6px; transition: color 0.2s;
-  }
-  .nav-cart-btn:hover { color: var(--cream); }
   /* Dropdowns */
   .nav-dropdown {
     position: absolute; top: 100%; left: 50%;
     transform: translateX(-50%) translateY(4px);
-    background: #fff;
+    background: #FBFBFB;
     box-shadow: 0 12px 48px rgba(0,0,0,0.14);
     opacity: 0; pointer-events: none;
     transition: opacity 0.2s, transform 0.2s;
@@ -199,7 +195,7 @@
     animation: fadeUp 0.8s 0.2s forwards;
   }
   .hero-title {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: clamp(62px, 7vw, 103px);
     font-weight: 300;
     line-height: 1.08;
@@ -288,7 +284,7 @@
   }
   .stat-item { display: flex; flex-direction: column; gap: 4px; }
   .stat-num {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 43px;
     font-weight: 300;
     color: var(--obsidian);
@@ -307,7 +303,7 @@
     display: block;
   }
   .section-title {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: clamp(43px, 4.8vw, 67px);
     font-weight: 300;
     line-height: 1.15;
@@ -337,7 +333,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1px;
-    background: rgba(255,255,255,0.08);
+    background: rgba(251,251,251,0.08);
   }
   .concepto-item {
     background: var(--obsidian);
@@ -351,7 +347,7 @@
     display: block;
   }
   .concepto-item h4 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 24px;
     font-weight: 400;
     color: var(--cream);
@@ -399,7 +395,7 @@
   .servicio-card:hover::before { transform: scaleX(1); }
   .servicio-card:hover { background: var(--white); transform: translateY(-4px); }
   .servicio-num {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 72px;
     color: var(--sand-dark);
     line-height: 1;
@@ -407,7 +403,7 @@
     font-weight: 300;
   }
   .servicio-card h3 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 31px;
     font-weight: 400;
     margin-bottom: 16px;
@@ -460,7 +456,7 @@
     background: none;
     border: none;
     padding: 14px 28px;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 14px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -492,7 +488,7 @@
   }
   .precio-table td.precio-val {
     color: var(--gold);
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 24px;
     text-align: right;
   }
@@ -512,7 +508,7 @@
     margin-top: 48px;
   }
   .membresia-box h3 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 34px;
     font-weight: 300;
     margin-bottom: 8px;
@@ -523,7 +519,7 @@
     white-space: nowrap;
   }
   .membresia-price .big {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 62px;
     font-weight: 300;
     color: var(--gold);
@@ -563,10 +559,10 @@
   }
   .form-input, .form-select, .form-textarea {
     width: 100%;
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(251,251,251,0.05);
+    border: 1px solid rgba(251,251,251,0.1);
     padding: 14px 16px;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 17px;
     color: var(--cream);
     outline: none;
@@ -588,7 +584,7 @@
     color: var(--obsidian);
     border: none;
     padding: 16px;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 13px;
     letter-spacing: 3px;
     text-transform: uppercase;
@@ -609,7 +605,7 @@
     padding: 40px;
   }
   #form-success h3 {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 34px;
     color: var(--gold);
     margin-bottom: 12px;
@@ -632,15 +628,33 @@
   }
   .stars { color: var(--gold); font-size: 17px; letter-spacing: 2px; margin-bottom: 29px; }
   .testimonio-card blockquote {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 24px;
+    font-family: 'Albert Sans', sans-serif;
+    font-size: 18px;
     font-weight: 300;
-    font-style: italic;
+    font-style: normal;
     color: var(--obsidian);
     line-height: 1.6;
     margin-bottom: 28px;
   }
-  .testimonio-author { font-size: 14px; letter-spacing: 2px; color: var(--stone); text-transform: uppercase; }
+  .testimonio-author { font-size: 14px; font-weight: 500; letter-spacing: 2px; color: var(--stone); text-transform: uppercase; }
+  /* Testimonios más angostos y centrados */
+  .testimonios-grid { max-width: 1140px; margin: 0 auto; background: none; gap: 0; }
+  @media (max-width: 1024px) { .testimonios-grid { max-width: 620px; } }
+  /* Testimonios en carrusel: se ven 3 (1 en celular) y rotan como la tienda del inicio */
+  .testi-carrusel { position: relative; max-width: 1140px; margin: 0 auto; }
+  #testimonios .testimonios-grid { display: block; overflow: hidden; max-width: none; touch-action: pan-y; }
+  .testi-pista { display: flex; will-change: transform; }
+  .testi-pista .testimonio-card { flex: 0 0 calc(100% / 3); box-sizing: border-box; }
+  .testi-carrusel .testi-flecha { top: 50%; }
+  .testi-flecha--izq { left: -56px; }
+  .testi-flecha--der { right: -56px; }
+  @media (max-width: 1240px) { .testi-carrusel { max-width: calc(100% - 112px); } }
+  @media (max-width: 900px) {
+    .testi-carrusel { max-width: calc(100% - 48px); }
+    .testi-pista .testimonio-card { flex-basis: 100%; }
+    .testi-flecha--izq { left: -24px; }
+    .testi-flecha--der { right: -24px; }
+  }
 
   /* ─── CONTACTO BAR ─── */
   .contacto-bar {
@@ -651,7 +665,7 @@
     justify-content: space-between;
   }
   .contacto-bar p {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 29px;
     font-style: italic;
     color: var(--obsidian);
@@ -679,11 +693,11 @@
     grid-template-columns: 2fr 1fr 1fr 1fr;
     gap: 60px;
     padding-bottom: 60px;
-    border-bottom: 1px solid rgba(255,255,255,0.06);
+    border-bottom: 1px solid rgba(251,251,251,0.06);
     margin-bottom: 40px;
   }
   .footer-logo {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 34px;
     color: var(--cream);
     letter-spacing: 3px;
@@ -725,6 +739,13 @@
     transition: color 0.2s;
   }
   .footer-social a:hover { color: var(--gold); }
+  .footer-social .footer-ig { display: inline-flex; line-height: 0; }
+  /* Correo sobre el ícono de Instagram */
+  .footer-social { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .footer-social .footer-mail { color: inherit; font-size: 16px; letter-spacing: 0; }
+  @media (max-width: 1024px) { .footer-social { align-items: center; } }
+  /* Correo e ícono de Instagram en el color del logo (ECE7DC) */
+  .footer-social .footer-mail, .footer-social .footer-ig { color: #ECE7DC; }
 
   /* ─── ANIMATIONS ─── */
   @keyframes fadeUp {
@@ -754,7 +775,7 @@
   }
   .mobile-menu.open { display: flex; }
   .mobile-menu-section-title {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 10px;
     letter-spacing: 2.5px;
     text-transform: uppercase;
@@ -763,7 +784,7 @@
     display: block;
   }
   .mobile-menu a {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 14px;
     letter-spacing: 1.4px;
     text-transform: uppercase;
@@ -772,21 +793,21 @@
     padding: 13px 0;
     width: 100%;
     display: block;
-    border-bottom: 1px solid rgba(255,255,255,0.07);
+    border-bottom: 1px solid rgba(251,251,251,0.07);
     transition: color 0.2s, padding-left 0.2s;
   }
   .mobile-menu a:hover { color: var(--gold); padding-left: 6px; }
   .mobile-menu a.sub { font-size: 12px; letter-spacing: 1px; color: rgba(236,231,220,0.65); padding: 9px 0 9px 16px; }
   .mobile-menu a.sub:hover { color: var(--gold); padding-left: 22px; }
   .mobile-menu a.highlight { color: var(--gold); }
-  .mobile-menu .mobile-divider { width: 100%; height: 1px; background: rgba(255,255,255,0.12); margin: 12px 0; }
+  .mobile-menu .mobile-divider { width: 100%; height: 1px; background: rgba(251,251,251,0.12); margin: 12px 0; }
   /* mobile perfil button */
   .btn-mobile-perfil {
     display: none;
     align-items: center;
     gap: 6px;
     color: rgba(173,172,144,0.85);
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 11px;
     letter-spacing: 1.2px;
     text-transform: uppercase;
@@ -815,7 +836,6 @@
   /* ─── RESPONSIVE ─── */
   @media (max-width: 1024px) {
     nav { padding: 0 16px; height: 62px; }
-    nav.scrolled { height: 54px; }
     .nav-center { display: none; }
     .btn-agendar, .btn-ingresar { display: none; }
     /* mobile: solo ícono perfil, sin texto */
@@ -883,13 +903,13 @@
   }
   .popup-close:hover { color: var(--obsidian); }
   .popup-tag {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 11px; font-weight: 500;
     letter-spacing: 2.5px; text-transform: uppercase;
     color: var(--gold); margin-bottom: 16px;
   }
   .popup-title {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: clamp(40px, 6vw, 54px);
     font-weight: 300; line-height: 1.1;
     color: var(--obsidian); margin-bottom: 16px;
@@ -901,8 +921,8 @@
   }
   .popup-form { display: flex; flex-direction: column; gap: 12px; }
   .popup-input {
-    background: #fff; border: 1px solid rgba(37,38,15,0.2);
-    padding: 14px 18px; font-family: 'DM Sans', sans-serif;
+    background: #FBFBFB; border: 1px solid rgba(37,38,15,0.2);
+    padding: 14px 18px; font-family: 'Albert Sans', sans-serif;
     font-size: 15px; color: var(--obsidian);
     outline: none; transition: border-color 0.2s;
   }
@@ -911,7 +931,7 @@
   .popup-btn {
     background: var(--obsidian); color: var(--cream);
     border: none; padding: 15px 24px;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Albert Sans', sans-serif;
     font-size: 13px; font-weight: 500;
     letter-spacing: 1.5px; text-transform: uppercase;
     cursor: pointer; transition: background 0.2s;
@@ -956,7 +976,7 @@
     color: var(--gold); display: block; margin-bottom: 14px;
   }
   .trat-title {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: clamp(38px, 4vw, 54px);
     font-weight: 300; line-height: 1.1; margin-bottom: 18px;
   }
@@ -977,7 +997,7 @@
   .trat-grid.cols-1 { grid-template-columns: 1fr; max-width: 760px; }
   /* Card */
   .trat-card {
-    background: #fff; padding: 44px 36px;
+    background: #FBFBFB; padding: 44px 36px;
     display: flex; flex-direction: column;
     transition: box-shadow 0.25s, transform 0.25s;
     position: relative; overflow: hidden;
@@ -991,12 +1011,12 @@
   .trat-card:hover { transform: translateY(-3px); box-shadow: 0 20px 56px rgba(37,38,15,0.1); }
   .trat-card:hover::before { transform: scaleX(1); }
   .trat-card-num {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 48px; font-weight: 300; color: rgba(37,38,15,0.08);
     line-height: 1; margin-bottom: 8px;
   }
   .trat-card-name {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: 26px; font-weight: 400; color: var(--obsidian);
     margin-bottom: 12px; line-height: 1.2;
   }
@@ -1036,7 +1056,7 @@
   /* Laser special — single full card */
   .trat-laser-hero {
     max-width: 900px; margin: 0 auto;
-    background: #fff; display: grid; grid-template-columns: 1fr 1fr;
+    background: #FBFBFB; display: grid; grid-template-columns: 1fr 1fr;
     gap: 0;
   }
   .trat-laser-info { padding: 60px 56px; }
@@ -1070,7 +1090,7 @@
   }
   .qs-text .section-tag { color: var(--gold); }
   .qs-title {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: clamp(36px, 4vw, 52px); font-weight: 300;
     color: var(--cream); line-height: 1.1; margin-bottom: 24px;
   }
@@ -1088,28 +1108,28 @@
   }
   .qs-visual::before {
     content: 'Théra'; position: absolute; top: -20px; right: -20px;
-    font-family: 'Cormorant Garamond', serif; font-size: 180px;
-    font-weight: 300; color: rgba(255,255,255,0.04); line-height: 1;
+    font-family: 'Canela', serif; font-size: 180px;
+    font-weight: 300; color: rgba(251,251,251,0.04); line-height: 1;
     pointer-events: none;
   }
   .qs-stat { margin-bottom: 32px; }
-  .qs-stat-num { font-family: 'Cormorant Garamond', serif; font-size: 56px; font-weight: 300; color: var(--cream); line-height: 1; }
+  .qs-stat-num { font-family: 'Canela', serif; font-size: 56px; font-weight: 300; color: var(--cream); line-height: 1; }
   .qs-stat-label { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: rgba(173,172,144,0.5); }
 
   /* ─── EXPERTOS ─── */
   #expertos { padding: 100px 60px; background: var(--cream); }
   .expertos-header { text-align: center; max-width: 560px; margin: 0 auto 72px; }
   .expertos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; max-width: 1100px; margin: 0 auto 56px; }
-  .experto-card { background: #fff; padding: 48px 36px; text-align: center; transition: box-shadow 0.25s; }
+  .experto-card { background: #FBFBFB; padding: 48px 36px; text-align: center; transition: box-shadow 0.25s; }
   .experto-card:hover { box-shadow: 0 20px 56px rgba(37,38,15,0.1); }
   .experto-avatar {
     width: 100px; height: 100px; border-radius: 50%;
     background: linear-gradient(135deg, #36381E, #25260F);
     margin: 0 auto 24px; display: flex; align-items: center; justify-content: center;
-    font-family: 'Cormorant Garamond', serif; font-size: 36px;
+    font-family: 'Canela', serif; font-size: 36px;
     font-weight: 300; color: rgba(236,231,220,0.6);
   }
-  .experto-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; color: var(--obsidian); margin-bottom: 4px; }
+  .experto-name { font-family: 'Canela', serif; font-size: 22px; font-weight: 400; color: var(--obsidian); margin-bottom: 4px; }
   .experto-role { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
   .experto-bio { font-size: 13px; color: #777; line-height: 1.65; }
 
@@ -1117,7 +1137,7 @@
   #ubicaciones { padding: 100px 60px; background: #E3DED1; }
   .ubi-header { text-align: center; max-width: 540px; margin: 0 auto 72px; }
   .ubi-card {
-    max-width: 900px; margin: 0 auto; background: #fff;
+    max-width: 900px; margin: 0 auto; background: #FBFBFB;
     display: grid; grid-template-columns: 1.2fr 1fr; gap: 0;
     box-shadow: 0 8px 48px rgba(37,38,15,0.1);
   }
@@ -1139,9 +1159,9 @@
     border-left: 8px solid transparent; border-right: 8px solid transparent;
     border-top: 14px solid rgba(236,231,220,0.9);
   }
-  .ubi-map-label { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: rgba(236,231,220,0.8); font-weight: 300; }
+  .ubi-map-label { font-family: 'Canela', serif; font-size: 18px; color: rgba(236,231,220,0.8); font-weight: 300; }
   .ubi-info { padding: 48px 44px; display: flex; flex-direction: column; justify-content: center; }
-  .ubi-name { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 400; color: var(--obsidian); margin-bottom: 6px; }
+  .ubi-name { font-family: 'Canela', serif; font-size: 26px; font-weight: 400; color: var(--obsidian); margin-bottom: 6px; }
   .ubi-address { font-size: 15px; color: var(--stone); margin-bottom: 32px; line-height: 1.5; }
   .ubi-horarios { margin-bottom: 32px; }
   .ubi-horarios-title { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
@@ -1188,9 +1208,9 @@
   }
   .mem-tier { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
   .mem-card.featured .mem-tier { color: var(--warm-black); }
-  .mem-name { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 400; color: var(--cream); margin-bottom: 8px; }
+  .mem-name { font-family: 'Canela', serif; font-size: 28px; font-weight: 400; color: var(--cream); margin-bottom: 8px; }
   .mem-card.featured .mem-name { color: var(--obsidian); }
-  .mem-price { font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 300; color: var(--cream); line-height: 1; margin-bottom: 4px; }
+  .mem-price { font-family: 'Canela', serif; font-size: 52px; font-weight: 300; color: var(--cream); line-height: 1; margin-bottom: 4px; }
   .mem-card.featured .mem-price { color: var(--obsidian); }
   .mem-price-period { font-size: 11px; color: rgba(173,172,144,0.5); letter-spacing: 1px; margin-bottom: 32px; }
   .mem-card.featured .mem-price-period { color: var(--stone); }
@@ -1214,11 +1234,11 @@
   #lealtad { padding: 100px 60px; background: var(--cream); }
   .leal-header { text-align: center; max-width: 580px; margin: 0 auto 72px; }
   .leal-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; max-width: 1000px; margin: 0 auto 72px; }
-  .leal-level { background: #fff; padding: 44px 32px; text-align: center; position: relative; overflow: hidden; }
+  .leal-level { background: #FBFBFB; padding: 44px 32px; text-align: center; position: relative; overflow: hidden; }
   .leal-level-icon { font-size: 40px; margin-bottom: 16px; }
-  .leal-level-name { font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--obsidian); margin-bottom: 8px; }
+  .leal-level-name { font-family: 'Canela', serif; font-size: 26px; color: var(--obsidian); margin-bottom: 8px; }
   .leal-level-threshold { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
-  .leal-level-discount { font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 300; color: var(--obsidian); line-height: 1; margin-bottom: 4px; }
+  .leal-level-discount { font-family: 'Canela', serif; font-size: 48px; font-weight: 300; color: var(--obsidian); line-height: 1; margin-bottom: 4px; }
   .leal-level-discount-label { font-size: 11px; color: var(--stone); letter-spacing: 1px; margin-bottom: 24px; }
   .leal-level-perks { font-size: 13px; color: #777; line-height: 1.7; }
   .leal-level.gold { background: var(--obsidian); }
@@ -1229,10 +1249,10 @@
   .leal-level.gold .leal-level-perks { color: rgba(173,172,144,0.7); }
   /* How it works */
   .leal-how { max-width: 900px; margin: 0 auto 56px; }
-  .leal-how-title { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); text-align: center; margin-bottom: 48px; }
+  .leal-how-title { font-family: 'Canela', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); text-align: center; margin-bottom: 48px; }
   .leal-how-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
   .leal-how-item { text-align: center; }
-  .leal-how-num { font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 300; color: rgba(37,38,15,0.1); margin-bottom: 8px; }
+  .leal-how-num { font-family: 'Canela', serif; font-size: 48px; font-weight: 300; color: rgba(37,38,15,0.1); margin-bottom: 8px; }
   .leal-how-label { font-size: 13px; font-weight: 500; color: var(--obsidian); margin-bottom: 6px; }
   .leal-how-desc { font-size: 12px; color: var(--stone); line-height: 1.6; }
 
@@ -1246,20 +1266,20 @@
     display: flex; flex-direction: column; justify-content: space-between;
     box-shadow: 0 24px 64px rgba(0,0,0,0.4);
   }
-  .gc-card-logo { font-family: 'Cormorant Garamond', serif; font-size: 20px; letter-spacing: 2px; color: rgba(236,231,220,0.9); }
-  .gc-card-amount { font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 300; color: var(--cream); }
+  .gc-card-logo { font-family: 'Canela', serif; font-size: 20px; letter-spacing: 2px; color: rgba(236,231,220,0.9); }
+  .gc-card-amount { font-family: 'Canela', serif; font-size: 48px; font-weight: 300; color: var(--cream); }
   .gc-card-tag { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: rgba(173,172,144,0.5); }
   .gc-text .trat-title { color: var(--cream); }
   .gc-desc { font-size: 15px; color: rgba(173,172,144,0.7); line-height: 1.7; margin-bottom: 32px; }
   .gc-options { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
   .gc-option { border: 1px solid rgba(173,172,144,0.25); color: rgba(173,172,144,0.7); padding: 10px 20px; font-size: 13px; cursor: pointer; transition: all 0.2s; }
-  .gc-option:hover, .gc-option.active { border-color: var(--cream); color: var(--cream); background: rgba(255,255,255,0.05); }
+  .gc-option:hover, .gc-option.active { border-color: var(--cream); color: var(--cream); background: rgba(251,251,251,0.05); }
 
   /* ─── OFERTAS ─── */
   #ofertas { padding: 100px 60px; background: var(--cream); }
   .ofertas-header { text-align: center; max-width: 540px; margin: 0 auto 72px; }
   .ofertas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; max-width: 1100px; margin: 0 auto 56px; }
-  .oferta-card { background: #fff; padding: 36px; position: relative; overflow: hidden; }
+  .oferta-card { background: #FBFBFB; padding: 36px; position: relative; overflow: hidden; }
   .oferta-badge {
     position: absolute; top: 20px; right: 20px;
     background: var(--gold); color: var(--cream);
@@ -1267,10 +1287,10 @@
     padding: 4px 10px;
   }
   .oferta-cat { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--stone); margin-bottom: 12px; }
-  .oferta-name { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--obsidian); margin-bottom: 10px; font-weight: 400; }
+  .oferta-name { font-family: 'Canela', serif; font-size: 24px; color: var(--obsidian); margin-bottom: 10px; font-weight: 400; }
   .oferta-desc { font-size: 13px; color: #777; line-height: 1.6; margin-bottom: 20px; }
   .oferta-precio { display: flex; align-items: baseline; gap: 10px; margin-bottom: 20px; }
-  .oferta-precio-actual { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); }
+  .oferta-precio-actual { font-family: 'Canela', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); }
   .oferta-precio-antes { font-size: 14px; color: var(--stone); text-decoration: line-through; }
   .oferta-vigencia { font-size: 11px; color: var(--stone); margin-bottom: 20px; letter-spacing: 0.5px; }
   .oferta-cta { display: block; text-align: center; background: var(--obsidian); color: var(--cream); padding: 12px; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none; transition: background 0.2s; }
@@ -1285,12 +1305,12 @@
   #blog { padding: 100px 60px; background: var(--cream); }
   .blog-header { text-align: center; max-width: 540px; margin: 0 auto 72px; }
   .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; max-width: 1100px; margin: 0 auto 56px; }
-  .blog-card { background: #fff; overflow: hidden; transition: box-shadow 0.25s; }
+  .blog-card { background: #FBFBFB; overflow: hidden; transition: box-shadow 0.25s; }
   .blog-card:hover { box-shadow: 0 20px 56px rgba(37,38,15,0.1); }
   .blog-card-img { height: 200px; background: linear-gradient(135deg, #36381E, #25260F); display: flex; align-items: flex-end; padding: 20px; }
   .blog-card-cat { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: rgba(236,231,220,0.6); }
   .blog-card-body { padding: 28px; }
-  .blog-card-title { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--obsidian); margin-bottom: 10px; font-weight: 400; line-height: 1.3; }
+  .blog-card-title { font-family: 'Canela', serif; font-size: 20px; color: var(--obsidian); margin-bottom: 10px; font-weight: 400; line-height: 1.3; }
   .blog-card-excerpt { font-size: 13px; color: #777; line-height: 1.65; margin-bottom: 20px; }
   .blog-card-meta { font-size: 11px; color: var(--stone); letter-spacing: 1px; }
 
@@ -1298,7 +1318,7 @@
   #perfil { padding: 80px 60px; background: var(--cream); }
   .perfil-wrapper { max-width: 1100px; margin: 0 auto; }
   .perfil-header-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 48px; }
-  .perfil-welcome { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); }
+  .perfil-welcome { font-family: 'Canela', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); }
   .perfil-welcome span { font-style: italic; }
   .perfil-tabs { display: flex; gap: 0; border-bottom: 1px solid rgba(37,38,15,0.12); margin-bottom: 40px; overflow-x: auto; }
   .perfil-tab { padding: 12px 24px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--stone); cursor: pointer; border-bottom: 2px solid transparent; white-space: nowrap; transition: all 0.2s; }
@@ -1307,17 +1327,17 @@
   .perfil-panel { display: none; }
   .perfil-panel.active { display: block; }
   .perfil-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  .perfil-card { background: #fff; padding: 32px; }
+  .perfil-card { background: #FBFBFB; padding: 32px; }
   .perfil-card-title { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
   .perfil-field { margin-bottom: 20px; }
   .perfil-field label { display: block; font-size: 11px; color: var(--stone); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; }
   .perfil-field-val { font-size: 15px; color: var(--obsidian); padding: 10px 0; border-bottom: 1px solid rgba(37,38,15,0.08); }
   .perfil-puntos-display { text-align: center; padding: 32px 0; }
-  .perfil-puntos-num { font-family: 'Cormorant Garamond', serif; font-size: 72px; font-weight: 300; color: var(--obsidian); line-height: 1; }
+  .perfil-puntos-num { font-family: 'Canela', serif; font-size: 72px; font-weight: 300; color: var(--obsidian); line-height: 1; }
   .perfil-puntos-label { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
   .perfil-nivel-badge { display: inline-block; padding: 4px 16px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; }
   .perfil-nivel-plata { background: #E8E8E8; color: #666; }
-  .perfil-nivel-oro { background: #C9A84C; color: #fff; }
+  .perfil-nivel-oro { background: #C9A84C; color: #FBFBFB; }
   .perfil-nivel-diamante { background: var(--obsidian); color: var(--cream); }
   .perfil-agenda-item { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid rgba(37,38,15,0.07); font-size: 14px; }
   .perfil-agenda-item:last-child { border-bottom: none; }
@@ -1326,8 +1346,8 @@
   .perfil-agenda-estado { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; padding: 3px 10px; }
   .estado-confirmado { background: rgba(54,56,30,0.1); color: var(--warm-black); }
   .estado-completado { background: rgba(140,136,128,0.1); color: var(--stone); }
-  .perfil-login-prompt { text-align: center; padding: 80px 40px; background: #fff; max-width: 480px; margin: 0 auto; }
-  .perfil-login-prompt h3 { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); margin-bottom: 16px; }
+  .perfil-login-prompt { text-align: center; padding: 80px 40px; background: #FBFBFB; max-width: 480px; margin: 0 auto; }
+  .perfil-login-prompt h3 { font-family: 'Canela', serif; font-size: 32px; font-weight: 300; color: var(--obsidian); margin-bottom: 16px; }
   .perfil-login-prompt p { font-size: 15px; color: var(--stone); line-height: 1.6; margin-bottom: 32px; }
 
   /* ─── RESPONSIVE extras ─── */
@@ -1351,15 +1371,16 @@
     background: var(--cream);
     text-align: center;
   }
-  .home-trat-header { max-width: 600px; margin: 0 auto 64px; }
+  .home-trat-header { max-width: 820px; margin: 0 auto 64px; }
+  .home-trat-header .section-sub { max-width: 600px; margin-left: auto; margin-right: auto; }
   .home-trat-row {
-    display: flex; justify-content: center; gap: 40px;
-    flex-wrap: wrap; margin-bottom: 56px;
+    display: flex; justify-content: center; gap: 72px;
+    flex-wrap: wrap; margin-bottom: 0;
   }
-  .home-trat-item { text-align: center; text-decoration: none; color: inherit; }
+  .home-trat-item { text-align: center; text-decoration: none; color: inherit; width: 200px; }
   .home-trat-circle {
     width: 180px; height: 180px; border-radius: 50%;
-    overflow: hidden; margin: 0 auto 16px;
+    overflow: hidden; margin: 0 auto 26px;
     transition: transform 0.3s, box-shadow 0.3s;
     display: flex; align-items: flex-end;
     padding-bottom: 20px; justify-content: center;
@@ -1367,44 +1388,45 @@
   }
   .home-trat-circle img {
     position: absolute; inset: 0; width: 100%; height: 100%;
-    object-fit: cover; filter: brightness(0.75);
+    object-fit: cover;
     transition: filter 0.3s;
   }
+  .home-trat-item:hover .home-trat-circle img { filter: blur(4px); }
   .home-trat-circle-fallback {
     position: absolute; inset: 0; width: 100%; height: 100%;
   }
-  .home-trat-item:hover .home-trat-circle { transform: translateY(-6px); box-shadow: 0 20px 48px rgba(37,38,15,0.18); }
-  .home-trat-item:hover .home-trat-circle img { filter: brightness(0.85); }
-  .home-trat-label-wrap { position: relative; z-index: 1; }
-  .home-trat-label {
-    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
-    color: #fff; font-weight: 500; background: rgba(37,38,15,0.45);
-    padding: 4px 12px; backdrop-filter: blur(4px);
-  }
   .home-trat-name {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 18px; color: var(--obsidian);
+    font-family: 'Albert Sans', sans-serif;
+    font-size: 15px; color: var(--obsidian);
     font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    transition: color 0.3s;
   }
+  .home-trat-item:hover .home-trat-name { color: #ADAC90; }
   .home-trat-count { font-size: 11px; color: var(--stone); margin-top: 4px; }
   .home-trat-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
 
   /* Expertos teaser */
   #home-expertos {
-    display: grid; grid-template-columns: 1fr 1fr; 
-    min-height: 480px;
+    display: grid; grid-template-columns: 1fr;
+    padding: 0;
   }
+  .home-exp-dark > div, .home-exp-light > div { max-width: 640px; display: flex; flex-direction: column; }
   .home-exp-dark {
     background: var(--obsidian); padding: 80px 72px;
     display: flex; flex-direction: column; justify-content: center;
   }
+  .home-exp-img img { display: block; width: 100%; height: auto; }
+  .home-exp-cta { align-self: flex-start; color: #ECE7DC; font-family: 'Albert Sans', sans-serif; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: color .2s; }
+  .home-exp-cta:hover { color: #ADAC90; }
   .home-exp-light {
     background: var(--cream); padding: 80px 72px;
     display: flex; flex-direction: column; justify-content: center;
   }
   .home-exp-eyebrow { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
   .home-exp-title {
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Canela', serif;
     font-size: clamp(32px, 3vw, 44px); font-weight: 300; line-height: 1.15; margin-bottom: 24px;
   }
   .home-exp-dark .home-exp-title { color: var(--cream); }
@@ -1418,7 +1440,7 @@
     background: linear-gradient(135deg, #36381E, #25260F);
     border: 2px solid rgba(236,231,220,0.2);
     display: flex; align-items: center; justify-content: center;
-    font-family: 'Cormorant Garamond', serif; font-size: 20px;
+    font-family: 'Canela', serif; font-size: 20px;
     color: rgba(236,231,220,0.5); margin-right: -10px;
   }
 
@@ -1427,6 +1449,7 @@
     background: var(--obsidian);
     display: grid; grid-template-columns: 1fr 1fr;
     min-height: 480px;
+    padding: 0;
   }
   .home-ubi-photo {
     background: linear-gradient(145deg, #243f37, #162b22);
@@ -1438,11 +1461,11 @@
     background: linear-gradient(to bottom, transparent 30%, rgba(22,43,34,0.8) 100%);
   }
   .home-ubi-photo-tag { position: relative; z-index: 1; }
-  .home-ubi-photo-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: var(--cream); font-weight: 300; }
+  .home-ubi-photo-name { font-family: 'Canela', serif; font-size: 22px; color: var(--cream); font-weight: 300; }
   .home-ubi-photo-addr { font-size: 12px; color: rgba(173,172,144,0.6); margin-top: 4px; letter-spacing: 0.5px; }
   .home-ubi-info { padding: 80px 64px; display: flex; flex-direction: column; justify-content: center; }
   .home-ubi-eyebrow { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
-  .home-ubi-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px,3vw,44px); font-weight: 300; color: var(--cream); line-height: 1.15; margin-bottom: 20px; }
+  .home-ubi-title { font-family: 'Canela', serif; font-size: clamp(32px,3vw,44px); font-weight: 300; color: var(--cream); line-height: 1.15; margin-bottom: 20px; }
   .home-ubi-title em { font-style: italic; color: rgba(173,172,144,0.7); }
   .home-ubi-hours { margin-bottom: 36px; }
   .home-ubi-hour-row { display: flex; justify-content: space-between; font-size: 13px; padding: 7px 0; border-bottom: 1px solid rgba(173,172,144,0.08); }
@@ -1453,6 +1476,20 @@
   .home-ubi-btn-maps:hover { background: rgba(173,172,144,0.2); }
   .home-ubi-btn-ag { display: inline-flex; align-items: center; gap: 8px; background: var(--warm-black); color: var(--cream); padding: 12px 22px; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none; transition: background 0.2s; }
   .home-ubi-btn-ag:hover { background: #4A4C2C; }
+  /* Encuéntranos: Google Maps dentro del recuadro */
+  .home-ubi-map { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .home-ubi-photo::before { display: none; }
+  .home-ubi-photo { padding: 24px; }
+  .home-ubi-photo-tag { pointer-events: none; background: rgba(37,38,15,0.88); padding: 14px 18px; border-radius: 4px; }
+  /* Encuéntranos: fondo claro #FBFBFB y textos oscuros */
+  #home-ubicacion { background: #FBFBFB; }
+  .home-ubi-title { color: #25260F; }
+  .home-ubi-title em { color: #7C7B60; }
+  .home-ubi-hour-row { border-bottom-color: rgba(37,38,15,0.1); }
+  .home-ubi-hour-day { color: #7C7B60; }
+  .home-ubi-hour-time { color: #25260F; }
+  .home-ubi-btn-maps { background: transparent; color: #25260F; border-color: rgba(37,38,15,0.25); }
+  .home-ubi-btn-maps:hover { background: rgba(37,38,15,0.06); }
 
   /* Producto destacado */
   #home-producto { padding: 100px 60px; background: var(--cream); text-align: center; }
@@ -1464,36 +1501,103 @@
   .home-prod-visual-inner { text-align: center; }
   .home-prod-visual-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--obsidian); opacity: 0.4; margin-top: 12px; }
   .home-prod-eyebrow { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
-  .home-prod-title { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 300; color: var(--obsidian); line-height: 1.2; margin-bottom: 16px; }
+  .home-prod-title { font-family: 'Canela', serif; font-size: 36px; font-weight: 300; color: var(--obsidian); line-height: 1.2; margin-bottom: 16px; }
   .home-prod-desc { font-size: 15px; color: var(--stone); line-height: 1.7; margin-bottom: 28px; }
+  /* Tienda en el inicio: todo centrado, productos uno al lado del otro */
+  .home-prod-inner { max-width: 1120px; display: block; text-align: center; }
+  .home-prod-head { max-width: 560px; margin: 0 auto 56px; }
+  .home-prod-carrusel { position: relative; }
+  .home-prod-grid { overflow: hidden; text-align: left; touch-action: pan-y; }
+  .home-prod-pista { display: flex; gap: 28px; will-change: transform; }
+  .home-prod-card { flex: 0 0 calc((100% - 3 * 28px) / 4); }
+  .home-prod-flecha { position: absolute; top: calc((100% - 70px) / 2); transform: translateY(-50%); z-index: 1; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: none; border: none; padding: 0; color: #25260F; cursor: pointer; transition: color .2s, opacity .2s; }
+  .home-prod-flecha:hover { color: #7C7B60; }
+  .home-prod-flecha--izq { left: -56px; }
+  .home-prod-flecha--der { right: -56px; }
+  .home-prod-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+  .home-prod-foto { aspect-ratio: 4 / 5; background: #FBFBFB; border-radius: 4px; margin-bottom: 18px; }
+  .home-prod-marca { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #7C7B60; margin-bottom: 6px; }
+  .home-prod-nombre { font-family: 'Canela', serif; font-weight: 400; font-size: 20px; color: #25260F; margin: 0 0 8px; line-height: 1.2; transition: color .2s; }
+  .home-prod-card:hover .home-prod-nombre { color: #7C7B60; }
+  .home-prod-precio { font-size: 14px; color: #25260F; }
+  .home-prod-cta { margin-top: 56px; }
+  @media (max-width: 900px) {
+    .home-prod-pista { gap: 16px; }
+    .home-prod-card { flex-basis: calc((100% - 16px) / 2); }
+    .home-prod-flecha { width: 32px; height: 32px; }
+    .home-prod-flecha--izq { left: -24px; }
+    .home-prod-flecha--der { right: -24px; }
+    .home-prod-head { margin-bottom: 40px; }
+    .home-prod-nombre { font-size: 17px; }
+  }
+  /* Carrusel de productos: la cantidad visible baja de a una según el ancho (4 → 3 → 2 → 1) */
+  @media (min-width: 821px) and (max-width: 1100px) {
+    .home-prod-carrusel { margin: 0 40px; }
+    .home-prod-pista { gap: 28px; }
+    .home-prod-card { flex-basis: calc((100% - 2 * 28px) / 3); }
+    .home-prod-flecha { width: 32px; height: 32px; }
+    .home-prod-flecha--izq { left: -40px; }
+    .home-prod-flecha--der { right: -40px; }
+  }
+  @media (min-width: 561px) and (max-width: 820px) {
+    /* Deja siempre espacio a los lados para las flechas */
+    .home-prod-carrusel { max-width: min(516px, calc(100% - 104px)); margin: 0 auto; }
+    .home-prod-pista { gap: 16px; }
+    .home-prod-card { flex-basis: calc((100% - 16px) / 2); }
+    .home-prod-flecha--izq { left: -48px; }
+    .home-prod-flecha--der { right: -48px; }
+  }
+  @media (max-width: 560px) {
+    .home-prod-carrusel { max-width: min(250px, calc(100% - 88px)); margin: 0 auto; }
+    .home-prod-card { flex-basis: 100%; }
+    .home-prod-flecha--izq { left: -40px; }
+    .home-prod-flecha--der { right: -40px; }
+  }
+
+  /* Tienda en el inicio: 4 productos fijos, desenfocados, con "Próximamente" encima */
+  .home-prod-pronto-wrap { position: relative; max-width: none !important; margin: 0 !important; }
+  .home-prod-pronto-wrap .home-prod-grid { overflow: visible; }  /* sin recorte: el desenfoque se difumina suave hacia afuera */
+  .home-prod-pronto-wrap .home-prod-pista { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; transform: none !important; }
+  .home-prod-pronto-wrap .home-prod-card { filter: blur(14px); opacity: .85; user-select: none; pointer-events: none; }
+  .home-prod-pronto { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    font-family: 'Albert Sans', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 6px; text-transform: uppercase; color: #25260F; }
+  @media (max-width: 820px) {
+    .home-prod-pronto-wrap .home-prod-pista { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .home-prod-pronto { font-size: 13px; letter-spacing: 4px; }
+  }
 
   /* Ofertas exclusivas (email capture) */
   #home-ofertas { padding: 100px 60px; background: var(--obsidian); text-align: center; }
   .home-of-inner { max-width: 700px; margin: 0 auto; }
   .home-of-lock { font-size: 36px; margin-bottom: 24px; opacity: 0.3; }
   .home-of-eyebrow { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
-  .home-of-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(36px,4vw,52px); font-weight: 300; color: var(--cream); line-height: 1.1; margin-bottom: 20px; }
+  .home-of-title { font-family: 'Canela', serif; font-size: clamp(36px,4vw,52px); font-weight: 300; color: var(--cream); line-height: 1.1; margin-bottom: 20px; }
   .home-of-title em { font-style: italic; color: rgba(173,172,144,0.7); }
   .home-of-desc { font-size: 15px; color: rgba(173,172,144,0.65); line-height: 1.7; margin-bottom: 40px; }
   .home-of-preview { display: flex; gap: 16px; justify-content: center; margin-bottom: 48px; flex-wrap: wrap; }
-  .home-of-preview-item { background: rgba(255,255,255,0.04); border: 1px solid rgba(173,172,144,0.1); padding: 16px 20px; min-width: 160px; filter: blur(4px); user-select: none; }
+  .home-of-preview-item { background: rgba(251,251,251,0.04); border: 1px solid rgba(173,172,144,0.1); padding: 16px 20px; min-width: 160px; filter: blur(4px); user-select: none; }
   .home-of-preview-name { font-size: 14px; color: var(--cream); margin-bottom: 4px; }
-  .home-of-preview-price { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--cream); }
+  .home-of-preview-price { font-family: 'Canela', serif; font-size: 24px; color: var(--cream); }
   .home-of-form { display: flex; gap: 0; max-width: 480px; margin: 0 auto 16px; }
-  .home-of-input { flex: 1; background: rgba(255,255,255,0.06); border: 1px solid rgba(173,172,144,0.2); border-right: none; padding: 14px 20px; font-family: 'DM Sans', sans-serif; font-size: 14px; color: var(--cream); outline: none; }
+  .home-of-input { flex: 1; background: rgba(251,251,251,0.06); border: 1px solid rgba(173,172,144,0.2); border-right: none; padding: 14px 20px; font-family: 'Albert Sans', sans-serif; font-size: 14px; color: var(--cream); outline: none; }
   .home-of-input::placeholder { color: rgba(173,172,144,0.4); }
-  .home-of-submit { background: var(--warm-black); color: var(--cream); border: none; padding: 14px 28px; font-family: 'DM Sans', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; transition: background 0.2s; white-space: nowrap; }
+  .home-of-submit { background: var(--warm-black); color: var(--cream); border: none; padding: 14px 28px; font-family: 'Albert Sans', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; transition: background 0.2s; white-space: nowrap; }
   .home-of-submit:hover { background: #4A4C2C; }
   .home-of-legal { font-size: 11px; color: rgba(173,172,144,0.3); }
 
   /* Membresía + Puntos */
-  #home-programas { display: grid; grid-template-columns: 1fr 1fr; min-height: 420px; }
+  #home-programas { display: grid; grid-template-columns: 1fr; min-height: 420px; }
   .home-prog-block { padding: 80px 64px; display: flex; flex-direction: column; justify-content: space-between; text-decoration: none; transition: opacity 0.2s; }
   .home-prog-block:hover { opacity: 0.92; }
   .home-prog-block.left { background: #1e3a2e; }
-  .home-prog-block.right { background: #243f37; }
+  .home-prog-block.right { background: #7C7B60; }
+  /* Textos claros para que se lean sobre el fondo #7C7B60 */
+  .home-prog-block.right .home-prog-eyebrow { color: #ECE7DC; }
+  .home-prog-block.right .home-prog-title em { color: rgba(236,231,220,0.75); }
+  .home-prog-block.right .home-prog-desc { color: rgba(236,231,220,0.85); }
+  .home-prog-block .home-prog-cta { border-bottom: none; padding-bottom: 0; font-size: 12px; letter-spacing: 2.5px; }
   .home-prog-eyebrow { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
-  .home-prog-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px,3vw,40px); font-weight: 300; color: var(--cream); line-height: 1.2; margin-bottom: 16px; }
+  .home-prog-title { font-family: 'Canela', serif; font-size: clamp(28px,3vw,40px); font-weight: 300; color: var(--cream); line-height: 1.2; margin-bottom: 16px; }
   .home-prog-title em { font-style: italic; color: rgba(173,172,144,0.6); }
   .home-prog-desc { font-size: 14px; color: rgba(173,172,144,0.65); line-height: 1.7; margin-bottom: 36px; flex: 1; }
   .home-prog-cta { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--cream); display: flex; align-items: center; gap: 8px; border-bottom: 1px solid rgba(236,231,220,0.3); padding-bottom: 2px; align-self: flex-start; }
@@ -1502,7 +1606,7 @@
   #home-instagram { padding: 80px 60px; background: var(--cream); text-align: center; }
   .home-ig-header { margin-bottom: 48px; }
   .home-ig-handle { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-  .home-ig-title { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 300; color: var(--obsidian); margin-bottom: 0; }
+  .home-ig-title { font-family: 'Canela', serif; font-size: 36px; font-weight: 300; color: var(--obsidian); margin-bottom: 0; }
   .home-ig-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; max-width: 1100px; margin: 0 auto 40px; }
   .home-ig-post { aspect-ratio: 1; overflow: hidden; }
   .home-ig-post-inner { width: 100%; height: 100%; transition: transform 0.4s, filter 0.4s; filter: brightness(0.9); }
@@ -1511,10 +1615,81 @@
   .home-ig-colors:nth-child(2n) { background: linear-gradient(135deg, #7C7B60, #36381E); }
   .home-ig-colors:nth-child(3n) { background: linear-gradient(135deg, #ADAC90, #7C7B60); }
 
+  /* Newsletter */
+  #home-newsletter { padding: 96px 60px; background: #FBFBFB; text-align: center; }
+  .home-news-inner { max-width: 620px; margin: 0 auto; }
+  .home-news-inner .section-title { margin-bottom: 16px; }
+  .home-news-inner .section-sub { margin: 0 auto 40px; }
+  .home-news-form { display: flex; gap: 12px; max-width: 520px; margin: 0 auto; }
+  .home-news-form input[type="email"] {
+    flex: 1; min-width: 0; box-sizing: border-box; padding: 15px 18px;
+    background: transparent; border: 1px solid var(--warm-black); border-radius: 4px;
+    color: var(--obsidian); font-family: 'Albert Sans', sans-serif; font-size: 15px; font-weight: 300;
+    transition: border-color .2s;
+  }
+  .home-news-form input[type="email"]:focus { outline: none; border-color: var(--obsidian); }
+  .home-news-btn {
+    padding: 15px 32px; border: none; border-radius: 4px; cursor: pointer; white-space: nowrap;
+    background: var(--obsidian); color: var(--cream); font-family: 'Albert Sans', sans-serif;
+    font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; transition: background .2s;
+  }
+  .home-news-btn:hover { background: var(--warm-black); }
+  .home-news-btn:disabled { opacity: .6; cursor: default; }
+  .home-news-estado { margin: 16px 0 0; min-height: 1.5em; font-size: 15px; font-weight: 300; color: var(--stone); }
+  @media (max-width: 900px) {
+    #home-newsletter { padding: 72px 24px; }
+    .home-news-form { flex-direction: column; }
+  }
+
+  /* Blog en el inicio: centrado, 3 artículos recientes */
+  #home-blog { padding: 100px 60px; background: #FBFBFB; text-align: center; }
+  .home-blog-inner { max-width: 1120px; margin: 0 auto; }
+  .home-blog-head { max-width: 640px; margin: 0 auto 56px; }
+  .home-blog-head .section-sub { margin: 0 auto; }
+  .home-blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; text-align: left; }
+  .home-blog-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+  .home-blog-foto { aspect-ratio: 16 / 10; background: #ECE7DC; border-radius: 4px; margin-bottom: 20px; }
+  .home-blog-tag { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #7C7B60; margin-bottom: 8px; }
+  .home-blog-titulo { font-family: 'Canela', serif; font-weight: 400; font-size: 22px; line-height: 1.25; color: #25260F; margin: 0 0 10px; transition: color .2s; }
+  .home-blog-card:hover .home-blog-titulo { color: #7C7B60; }
+  .home-blog-meta { font-size: 12px; color: #7C7B60; }
+  .home-blog-cta { display: inline-block; margin-top: 56px; color: #25260F; font-family: 'Albert Sans', sans-serif; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; text-decoration: none; transition: color .2s; }
+  .home-blog-cta:hover { color: #7C7B60; }
+  @media (max-width: 900px) {
+    #home-blog { padding: 72px 24px; }
+    .home-blog-grid { grid-template-columns: 1fr; gap: 40px; }
+    .home-blog-head { margin-bottom: 40px; }
+  }
+
+  /* Caja de contacto (sección Contáctanos) */
+  .contacto-form { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; text-align: left; }
+  .contacto-fila { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .contacto-campo { display: flex; flex-direction: column; gap: 8px; }
+  .contacto-campo span { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #ADAC90; }
+  .contacto-campo span em { font-style: normal; text-transform: none; letter-spacing: 0; opacity: .7; }
+  .contacto-campo input, .contacto-campo textarea {
+    width: 100%; box-sizing: border-box; padding: 14px 16px;
+    background: transparent; border: 1px solid rgba(236,231,220,0.25); border-radius: 4px;
+    color: #ECE7DC; font-family: 'Albert Sans', sans-serif; font-size: 15px; font-weight: 300;
+    transition: border-color .2s; resize: vertical;
+  }
+  .contacto-campo input:focus, .contacto-campo textarea:focus { outline: none; border-color: #ADAC90; }
+  .contacto-enviar {
+    align-self: center; margin-top: 12px; padding: 16px 40px; border: none; border-radius: 4px; cursor: pointer;
+    background: #ECE7DC; color: #25260F; font-family: 'Albert Sans', sans-serif; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase;
+    transition: background .2s;
+  }
+  .contacto-enviar:hover { background: #ADAC90; }
+  .contacto-enviar:disabled { opacity: .6; cursor: default; }
+  .contacto-trampa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .contacto-estado { margin: 0; min-height: 1.5em; text-align: center; font-size: 15px; font-weight: 300; color: #ECE7DC; }
+  @media (max-width: 600px) { .contacto-fila { grid-template-columns: 1fr; } }
+
   /* Responsive homepage */
   @media (max-width: 900px) {
     #home-expertos, #home-ubicacion, .home-prod-inner, #home-programas { grid-template-columns: 1fr; }
-    .home-trat-row { gap: 24px; }
+    .home-trat-row { gap: 32px; }
+    .home-trat-item { width: auto; }
     .home-trat-circle { width: 140px; height: 140px; }
     .home-ig-grid { grid-template-columns: repeat(3, 1fr); }
     #home-tratamientos, #home-producto, #home-ofertas, #home-instagram { padding: 72px 24px; }
@@ -1522,26 +1697,6 @@
   }
 
 
-.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.35);z-index:8000;opacity:0;pointer-events:none;transition:opacity 0.3s;}
-.cart-overlay.open{opacity:1;pointer-events:all;}
-.cart-panel{position:fixed;top:0;right:-420px;width:400px;max-width:95vw;height:100vh;background:#fff;z-index:8001;box-shadow:-8px 0 40px rgba(0,0,0,0.12);transition:right 0.35s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;}
-.cart-panel.open{right:0;}
-.cart-header{padding:28px 28px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(37,38,15,0.08);}
-.cart-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:300;color:var(--obsidian);}
-.cart-close{background:none;border:none;font-size:20px;cursor:pointer;color:var(--stone);padding:4px;}
-.cart-body{flex:1;overflow-y:auto;padding:20px 28px 28px;}
-.cart-empty{text-align:center;padding:60px 0;}
-.cart-empty-icon{font-size:48px;margin-bottom:16px;}
-.cart-empty p{font-size:16px;color:var(--stone);}
-.cart-item{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(37,38,15,0.07);}
-.cart-item-name{font-size:15px;color:var(--obsidian);margin-bottom:4px;}
-.cart-item-qty{font-size:13px;color:var(--stone);}
-.cart-item-right{display:flex;align-items:center;gap:12px;flex-shrink:0;}
-.cart-item-price{font-size:15px;font-weight:500;color:var(--obsidian);}
-.cart-item-remove{background:none;border:none;color:var(--stone);cursor:pointer;font-size:14px;padding:2px;}
-.cart-subtotal{display:flex;justify-content:space-between;padding:16px 0;font-size:16px;color:var(--obsidian);margin-top:8px;border-top:1px solid rgba(37,38,15,0.12);}
-.nav-cart-btn{position:relative;}
-#cart-badge{position:absolute;top:-6px;right:-6px;width:18px;height:18px;background:var(--warm-black);color:#fff;border-radius:50%;font-size:11px;display:none;align-items:center;justify-content:center;font-family:'DM Sans',sans-serif;}
 
   </style>
   <!-- Open Graph / WhatsApp / Social -->
@@ -1563,449 +1718,170 @@
 .btn-agendar:hover{background:#ECE7DC!important}
 </style>
 <style id="thera-hero">
-#hero.hero2{display:block;position:relative;min-height:100vh;padding-top:76px;background:url(/img/hero-inyeccion.jpg) center 17%/cover #25260F;overflow:hidden}
+#hero.hero2{display:block;position:relative;height:80vh;min-height:520px;padding:0;background:#ADAC90;overflow:hidden}
+.hero2-slide{position:absolute;inset:0;padding-top:76px;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s linear .9s}
+.hero2-slide.is-active{opacity:1;visibility:visible;transition:opacity .9s ease,visibility 0s}
+.hero2-slide--img{background:url(/img/Imagen_AI-reflejada.jpg) center 17%/cover #25260F}
+.hero2-slide--claro{background:#ADAC90}
+.hero2-slide--hoja{background-image:url(/img/m2-hoja.jpg);background-position:center}
+.hero2-slide--espacio{background-image:url(/img/Sin-t%C3%ADtulo-3.jpg);background-position:center 60%}
 .hero2-ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(37,38,15,.18) 0%,rgba(37,38,15,.28) 55%,rgba(37,38,15,.62) 100%)}
-.hero2-in{position:relative;min-height:calc(100vh - 76px);display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:0 24px 64px;color:#ECE7DC}
-.hero2-logo{width:min(440px,70%);margin-top:105px}
-.hero2-bot{display:flex;flex-direction:column;align-items:center;gap:26px}
-.hero2-tag{font-family:'Cormorant Garamond',serif;font-size:24px;letter-spacing:.02em;margin:0}
-.hero2-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.hero2-btn{background:#ECE7DC;color:#25260F;border:1px solid #ECE7DC;padding:12px 26px;border-radius:999px;font-size:10px;letter-spacing:2px;text-transform:uppercase;text-decoration:none}
-.hero2-btn-o{background:transparent;color:#ECE7DC}
-@media(max-width:900px){#hero.hero2{background-position:center 12%}.hero2-logo{width:min(300px,72%);margin-top:70px}.hero2-tag{font-size:20px}.hero2-in{padding-bottom:48px}}
-nav:not(.scrolled) .nav-logo{display:none}
+.hero2-in{position:relative;height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:0 80px;color:#ECE7DC}
+.hero2-slide--claro .hero2-in{color:#25260F}
+.hero2-bot{position:relative}
+.hero2-tag{font-family:'Canela',serif;font-size:clamp(36px,4.2vw,60px);line-height:1.1;letter-spacing:.01em;margin:0;max-width:11em;text-wrap:balance}
+.hero2-cta{position:absolute;top:100%;left:0;margin-top:28px;white-space:nowrap;color:#ECE7DC;font-family:'Albert Sans',sans-serif;font-size:12px;letter-spacing:2.5px;text-transform:uppercase;text-decoration:none;transition:color .2s}
+.hero2-slide--claro .hero2-cta{color:#25260F}
+.hero2-cta:hover{color:#25260F}
+.hero2-slide--claro .hero2-cta:hover{color:#ECE7DC}
+.hero2-dots{position:absolute;left:50%;transform:translateX(-50%);bottom:40px;z-index:2;display:flex;gap:12px}
+.hero2-dot{width:9px;height:9px;padding:0;border:1px solid #ECE7DC;border-radius:50%;cursor:pointer;background:transparent;transition:background .3s,border-color .3s}
+.hero2-dot.is-active{background:#ECE7DC}
+#hero.is-claro .hero2-dot{border-color:#25260F;background:transparent}
+#hero.is-claro .hero2-dot.is-active{background:#25260F}
+@media(max-width:900px){.hero2-slide--img{background-position:center 12%}.hero2-slide--hoja{background-position:center}.hero2-slide--espacio{background-position:40% 60%}.hero2-tag{font-size:30px}.hero2-in{padding:0 24px}.hero2-dots{bottom:28px}}
+@media(prefers-reduced-motion:reduce){.hero2-slide,.hero2-slide.is-active{transition:none}}
+
+</style>
+<script>
+  // Llegada desde otra página del sitio: el contenido aparece desdifuminándose
+  (function () {
+    try {
+      var t = sessionStorage.getItem('thera-transicion');
+      if (t) {
+        sessionStorage.removeItem('thera-transicion');
+        if (t === 'rapida') document.documentElement.classList.add('transicion-rapida');
+        document.documentElement.classList.add('entrada-pagina');
+        setTimeout(function () { document.documentElement.classList.remove('entrada-pagina', 'transicion-rapida'); }, 1600);
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="/menu-lateral.css?v=78">
+<script src="/menu-lateral.js?v=9" defer></script>
+<link rel="stylesheet" href="/botones.css?v=6">
+
+<!-- Mapa propio (MapLibre) en la sección Encuéntranos -->
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+<style>
+  #mapa-thera.home-ubi-map { position: absolute; inset: 0; width: 100%; height: 100%; background: #25260F; }
+  /* pin de la dirección: rojo con el círculo de adentro transparente */
+  #mapa-thera .pin-thera { width: 27px; height: 41px; cursor: pointer; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+  /* recuadro que aparece al hacer clic en el pin */
+  #mapa-thera .maplibregl-popup-content {
+    background: #ECE7DC; color: #25260F;
+    font-family: 'Albert Sans', sans-serif; font-weight: 300; font-size: 13px; line-height: 1.5;
+    border-radius: 8px; padding: 12px 16px;
+  }
+  #mapa-thera .maplibregl-popup-content a { color: #36381E; font-weight: 600; }
+  #mapa-thera .maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: #ECE7DC; }
+  /* créditos del mapa (obligatorios) en tonos oscuros */
+  #mapa-thera .maplibregl-ctrl-attrib { background: rgba(37,38,15,.75); color: #7C7B60; }
+  #mapa-thera .maplibregl-ctrl-attrib a { color: #ADAC90; }
+  /* botones + / − e (i) en oscuro */
+  #mapa-thera .maplibregl-ctrl-group { background: #36381E; box-shadow: none; }
+  #mapa-thera .maplibregl-ctrl-group button + button { border-top-color: #25260F; }
+  #mapa-thera .maplibregl-ctrl-icon,
+  #mapa-thera .maplibregl-ctrl-attrib-button { filter: invert(0.9) sepia(0.3); }
 </style>
 </head>
 <body>
-<!-- POPUP BIENVENIDA -->
-<div id="popup-overlay" class="popup-overlay">
-  <div class="popup-card">
-    <button class="popup-close" onclick="cerrarPopup()">✕</button>
-    <div class="popup-tag">Oferta exclusiva de bienvenida</div>
-    <h2 class="popup-title">15% off<br><em>en tu primera sesión</em></h2>
-    <p class="popup-desc">Déjanos tu correo y recibe tu código de descuento al instante.</p>
-    <form class="popup-form" id="popup-form" onsubmit="submitPopup(event)">
-      <input type="email" class="popup-input" id="popup-email" placeholder="tu@correo.cl" required>
-      <button type="submit" class="popup-btn">Quiero mi descuento →</button>
-    </form>
-    <div class="popup-success" id="popup-success">
-      <div class="popup-check">✓</div>
-      <p>¡Listo! Tu código es <strong>BIENVENIDA15</strong></p>
-      <p class="popup-note">Te lo enviamos a tu correo en breve.</p>
-    </div>
-    <p class="popup-legal">Sin spam. Puedes darte de baja cuando quieras.</p>
-  </div>
-</div>
 <!-- CURSOR -->
 <div class="cursor" id="cursor"></div>
 <div class="cursor-ring" id="cursorRing"></div>
-<!-- MOBILE MENU -->
-<div class="mobile-menu" id="mobileMenu">
-  <button class="close-menu" onclick="toggleMenu()">✕</button>
-
-  <a href="/tratamientos.html" onclick="toggleMenu()">Tratamientos</a>
-  <a href="/ubicaciones.html" onclick="toggleMenu()">Ubicaciones</a>
-  <a href="/tienda.html" onclick="toggleMenu()">Tienda</a>
-  <a href="/ofertas.html" onclick="toggleMenu()">Ofertas Especiales</a>
-
-  <div class="mobile-divider"></div>
-
-  <a href="/quienes-somos.html" onclick="toggleMenu()">Quiénes Somos</a>
-  <a href="/expertos.html" onclick="toggleMenu()">Nuestros Expertos</a>
-  <a href="/blog.html" onclick="toggleMenu()">Blog</a>
-  <a href="/gift-cards.html" onclick="toggleMenu()">Gift Cards</a>
-  <a href="/membresia.html" onclick="toggleMenu()">Suscripciones Théra</a>
-  <a href="/lealtad.html" onclick="toggleMenu()">Théra Puntos</a>
-  <a href="/referidos.html" onclick="toggleMenu()">Programa de Referidos</a>
-
-  <div class="mobile-divider"></div>
-
-  <a href="https://ff.healthatom.io/8VnVsB" target="_blank" rel="noopener" class="highlight" onclick="toggleMenu()">Agendar Ahora →</a>
-</div>
-
-<!-- NAV -->
-<nav id="navbar">
-
-  <!-- Logo -->
-  <a href="/" class="nav-logo">
-    <img src="/img/logo-thera.png" style="height:34px;width:auto;display:block;" alt="Théra Med Spa">
-  </a>
-
-  <!-- Center nav links -->
-  <ul class="nav-center">
-
-    <!-- Tratamientos (con dropdown) -->
-    <li class="has-dropdown" id="nav-tratamientos">
-      <a href="/tratamientos.html">
-        Tratamientos
-        <svg class="nav-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="2,3 5,7 8,3"/></svg>
-      </a>
-      <div class="nav-dropdown dropdown-mega" id="dd-tratamientos">
-        <div class="dropdown-col">
-          <div class="dropdown-col-title">Inyectables</div>
-          <a href="/inyectables.html">Toxina Botulínica</a>
-          <a href="/inyectables.html">Ácido Hialurónico</a>
-          <a href="/inyectables.html">Sculptra</a>
-          <a href="/inyectables.html">Exosomas</a>
-          <a href="/inyectables.html">Vitaminas</a>
-        </div>
-        <div class="dropdown-col">
-          <div class="dropdown-col-title">Remodelación Corporal</div>
-          <a href="/corporal.html">Lipoescultura sin cirugía</a>
-          <a href="/corporal.html">Reafirmante corporal</a>
-          <a href="/corporal.html">Drenaje linfático</a>
-          <a href="/corporal.html">Push Up</a>
-        </div>
-        <div class="dropdown-col">
-          <div class="dropdown-col-title">Depilación Láser</div>
-          <a href="/laser.html">Depilación Láser Soprano Ice</a>
-        </div>
-        <div class="dropdown-col">
-          <div class="dropdown-col-title">Tratamientos Faciales</div>
-          <a href="/facial.html">Limpieza facial</a>
-          <a href="/facial.html">Rejuvenecimiento facial</a>
-          <a href="/facial.html">Reducción de papada</a>
-          <a href="/facial.html">EmFusion</a>
-        </div>
-      </div>
-    </li>
-
-    <li><a href="/ubicaciones.html">Ubicaciones</a></li>
-    <li><a href="/tienda.html">Tienda</a></li>
-    <li><a href="/ofertas.html">Ofertas Especiales</a></li>
-
-    <!-- Más (dropdown simple) -->
-    <li class="has-dropdown" id="nav-mas">
-      <a href="#">
-        Más
-        <svg class="nav-chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="2,3 5,7 8,3"/></svg>
-      </a>
-      <div class="nav-dropdown dropdown-simple" id="dd-mas">
-        <a href="/quienes-somos.html">Quiénes Somos</a>
-        <a href="/gift-cards.html">Gift Cards</a>
-        <a href="/expertos.html">Conoce a Nuestros Expertos</a>
-        <a href="/blog.html">Blog</a>
-        <a href="/membresia.html">Suscripciones Théra</a>
-        <a href="/lealtad.html">Théra Puntos</a>
-        <a href="/referidos.html">Programa de Referidos</a>
-      </div>
-    </li>
-
-  </ul>
-
-  <!-- Right actions -->
-  <div class="nav-actions">
-    <a href="https://ff.healthatom.io/8VnVsB" target="_blank" rel="noopener" class="btn-agendar">Agendar Ahora</a>
-    <a href="/perfil.html" class="btn-ingresar">Ingresar</a>
-    <a href="/perfil.html" class="btn-mobile-perfil" id="btn-mobile-perfil">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-      <span id="btn-mobile-perfil-text">Ingresar</span>
-    </a>
-    <button class="nav-cart-btn" aria-label="Carrito">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
-      </svg>
-    </button>
-    <button class="hamburger" onclick="toggleMenu()">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-
-</nav>
-
-<!-- HERO -->
-<section id="hero" class="hero2">
-  <div class="hero2-ov"></div>
-  <div class="hero2-in">
-    <img class="hero2-logo" src="/img/logo-thera.png" alt="Théra Med Spa">
-    <div class="hero2-bot">
-      <p class="hero2-tag">Tu momento de bienestar, cerca de ti.</p>
-      <div class="hero2-btns">
-        <a href="https://ff.healthatom.io/8VnVsB" target="_blank" rel="noopener" class="hero2-btn">Agendar hora</a>
-        <a href="/tratamientos.html" class="hero2-btn hero2-btn-o">Ver tratamientos</a>
-      </div>
-    </div>
+<!-- VIDEO PORTADA (mismo video de la lista de espera, sin sonido y en loop) -->
+<section id="video-portada" style="position:relative; width:100%; height:100vh; height:100svh; overflow:hidden; background:#5E6450;">
+  <video autoplay muted loop playsinline disablepictureinpicture preload="auto" poster="/img/lista-espera-fondo-poster.jpg" aria-hidden="true"
+         style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;">
+    <source src="/img/lista-espera-fondo.mp4" type="video/mp4">
+  </video>
+  <div class="portada-texto">
+    <img class="portada-logo" src="/img/logo-thera-portada.svg" alt="Théra MedSpa">
+    <h1 class="portada-titulo">Nos vemos<br class="portada-salto-movil"> muy pronto</h1>
+    <p class="portada-sub">Somos un Med Spa ubicado en Santiago de Chile, en el cual encontrarás un espacio exclusivo para ti y tu bienestar.<br><br>Estamos muy emocionados de conocerte.</p>
+    <p class="portada-ig-texto">No te pierdas ninguna novedad</p>
+    <a class="portada-ig-boton" href="https://www.instagram.com/theramedspa/" target="_blank" rel="noopener">Síguenos en Instagram<svg class="portada-ig-flecha" aria-hidden="true" width="16" height="8" viewBox="0 0 16 8" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 4h15M11.5 0.5L15 4l-3.5 3.5"/></svg></a>
   </div>
 </section>
+<style>
+  #video-portada .portada-texto {
+    position: relative; z-index: 1; height: 100%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 0 24px; color: #ECE7DC;
+  }
+  #video-portada .portada-logo { width: clamp(150px, 18vw, 230px); height: auto; margin: 0 0 36px; }
+  #video-portada .portada-eyebrow {
+    font-family: 'Albert Sans', sans-serif; font-size: 12px; letter-spacing: 0.24em;
+    text-transform: uppercase; margin: 0 0 20px;
+  }
+  #video-portada .portada-titulo {
+    font-family: 'Canela', serif; font-weight: 400; color: #ECE7DC;
+    font-size: clamp(40px, 7vw, 84px); line-height: 1.05; margin: 0 0 24px;
+  }
+  #video-portada .portada-sub {
+    font-family: 'Albert Sans', sans-serif; font-weight: 300;
+    font-size: clamp(15px, 1.6vw, 18px); line-height: 1.6; max-width: 620px; margin: 0;
+  }
+  #video-portada .portada-cierre {
+    font-family: 'Albert Sans', sans-serif; font-weight: 300;
+    font-size: clamp(15px, 1.6vw, 18px); line-height: 1.6; color: #ECE7DC; margin: 16px 0 0;
+  }
+  #video-portada .portada-ig-texto {
+    font-family: 'Albert Sans', sans-serif; font-size: 12px; letter-spacing: 0.2em;
+    text-transform: uppercase; color: #ECE7DC; margin: 44px 0 14px;
+  }
+  #video-portada .portada-ig-boton {
+    font-family: 'Albert Sans', sans-serif; font-size: 12px; letter-spacing: 0.2em;
+    text-transform: uppercase; color: #ECE7DC; text-decoration: underline;
+    text-underline-offset: 5px; text-decoration-thickness: 1px; transition: opacity .25s;
+  }
+  #video-portada .portada-ig-boton:hover { opacity: .7; }
+  #video-portada .portada-ig-flecha { display: inline-block; vertical-align: middle; margin: -2px 0 0 10px; text-decoration: none; transition: transform .25s; }
+  #video-portada .portada-ig-boton:hover .portada-ig-flecha { transform: translateX(4px); }
+  /* Video un poco más oscuro: bajar el número = más oscuro, 1 = original */
+  #video-portada video { filter: brightness(.82); }
+  #video-portada .portada-salto-movil { display: none; }
+  @media (max-width: 700px) { #video-portada .portada-salto-movil { display: inline; } }
+  @media (max-width: 700px) { #video-portada .solo-escritorio { display: none; } }
+</style>
 
-
-
-
-<!-- TRATAMIENTOS HOME -->
-<section id="home-tratamientos">
-  <div class="home-trat-header reveal">
-    <span class="section-tag">Tratamientos</span>
-    <h2 class="section-title">Resultados que se notan,<br><em>de forma natural</em></h2>
-    <p class="section-sub" style="margin-top:16px;">Tecnología de primer nivel, médicos certificados, resultados comprobados.</p>
-  </div>
-  <div class="home-trat-row">
-    <a href="inyectables.html" class="home-trat-item reveal">
-      <div class="home-trat-circle">
-        <img src="/img/trat-inyectables.jpg" alt="Inyectables">
-        <div class="home-trat-label-wrap">
-          <span class="home-trat-label">Inyectables</span>
-        </div>
-      </div>
-      <div class="home-trat-name">Inyectables</div>
-    </a>
-    <a href="corporal.html" class="home-trat-item reveal">
-      <div class="home-trat-circle">
-        <img src="/img/trat-corporal.jpg" alt="Remodelación Corporal">
-        <div class="home-trat-label-wrap">
-          <span class="home-trat-label">Remodelación</span>
-        </div>
-      </div>
-      <div class="home-trat-name">Remodelación Corporal</div>
-    </a>
-    <a href="laser.html" class="home-trat-item reveal">
-      <div class="home-trat-circle">
-        <img src="/img/trat-laser.jpg" alt="Depilación Láser">
-        <div class="home-trat-label-wrap">
-          <span class="home-trat-label">Depilación</span>
-        </div>
-      </div>
-      <div class="home-trat-name">Depilación Láser</div>
-    </a>
-    <a href="facial.html" class="home-trat-item reveal">
-      <div class="home-trat-circle">
-        <img src="/img/trat-facial.jpg" alt="Tratamientos Faciales">
-        <div class="home-trat-label-wrap">
-          <span class="home-trat-label">Facial</span>
-        </div>
-      </div>
-      <div class="home-trat-name">Tratamientos Faciales</div>
-    </a>
-  </div>
-  <div class="home-trat-ctas reveal">
-    <a href="https://ff.healthatom.io/8VnVsB" target="_blank" rel="noopener" class="btn-primary">Agendar ahora</a>
-    <a href="inyectables.html" class="btn-ghost">Ver todos los tratamientos</a>
-  </div>
-</section>
-
-<!-- EXPERTOS HOME -->
-<section id="home-expertos">
-  <div class="home-exp-dark reveal">
-    <div>
-      <div class="home-exp-eyebrow">Nuestro equipo</div>
-      <h2 class="home-exp-title">Cada tratamiento,<br>en manos certificadas</h2>
-      <p class="home-exp-text">Médicos estetas con formación internacional y años de experiencia. Nunca un tratamiento sin evaluación previa. Nunca un resultado genérico.</p>
-      <div class="home-exp-avatars">
-        <div class="home-exp-avatar">D</div>
-        <div class="home-exp-avatar">D</div>
-        <div class="home-exp-avatar">T</div>
-      </div>
-      <a href="expertos.html" class="btn-primary" style="align-self:flex-start;">Conoce al equipo →</a>
-    </div>
-  </div>
-  <div class="home-exp-light reveal">
-    <div>
-      <div class="home-exp-eyebrow">Quiénes somos</div>
-      <h2 class="home-exp-title">Medicina estética<br>sin letra chica</h2>
-      <p class="home-exp-text">Théra nació para reunir todos los servicios de medicina estética en un mismo lugar, con ubicaciones convenientes. Sin presión, sin tratamientos innecesarios.</p>
-      <a href="quienes-somos.html" class="btn-ghost">Nuestra historia →</a>
-    </div>
-  </div>
-</section>
-
-<!-- UBICACIÓN HOME -->
-<section id="home-ubicacion">
-  <div class="home-ubi-photo">
-    <div class="home-ubi-photo-tag">
-      <div class="home-ubi-photo-name">Théra MedSpa</div>
-      <div class="home-ubi-photo-addr">Don Carlos 2945, Las Condes</div>
-    </div>
-  </div>
-  <div class="home-ubi-info reveal">
-    <div class="home-ubi-eyebrow">Encuéntranos</div>
-    <h2 class="home-ubi-title">Visítanos en<br><em>Las Condes</em></h2>
-    <div class="home-ubi-hours">
-      <div class="home-ubi-hour-row"><span class="home-ubi-hour-day">Lunes — Viernes</span><span class="home-ubi-hour-time">09:00 — 19:00</span></div>
-      <div class="home-ubi-hour-row"><span class="home-ubi-hour-day">Sábado</span><span class="home-ubi-hour-time">10:00 — 15:00</span></div>
-      <div class="home-ubi-hour-row"><span class="home-ubi-hour-day">Domingo</span><span class="home-ubi-hour-time">Cerrado</span></div>
-    </div>
-    <div class="home-ubi-btns">
-      <a href="https://maps.google.com/?q=Don+Carlos+2945,+Las+Condes,+Santiago" target="_blank" class="home-ubi-btn-maps">Ver en Google Maps →</a>
-      <a href="https://ff.healthatom.io/8VnVsB" target="_blank" rel="noopener" class="home-ubi-btn-ag">Agendar hora</a>
-    </div>
-  </div>
-</section>
-
-<!-- PRODUCTO DESTACADO -->
-<section id="home-producto">
-  <div class="home-prod-inner reveal">
-    <div class="home-prod-visual">
-      <div class="home-prod-visual-inner">
-        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="rgba(37,38,15,0.25)" stroke-width="1"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-        <div class="home-prod-visual-label">Próximamente</div>
-      </div>
-    </div>
-    <div>
-      <div class="home-prod-eyebrow">Tienda</div>
-      <h2 class="home-prod-title">Skincare médico para llevar a casa</h2>
-      <p class="home-prod-desc">Estamos curating los mejores productos de medicina estética para que puedas mantener tus resultados entre sesiones. Pronto disponible.</p>
-      <a href="tienda.html" class="btn-primary">Avisar cuando esté disponible</a>
-    </div>
-  </div>
-</section>
-
-<!-- OFERTAS EXCLUSIVAS -->
-<section id="home-ofertas">
-  <div class="home-of-inner reveal">
-    <div class="home-of-lock">🔒</div>
-    <div class="home-of-eyebrow">Ofertas Especiales</div>
-    <h2 class="home-of-title">Accede a descuentos<br><em>que no publicamos</em></h2>
-    <p class="home-of-desc">Nuestras mejores ofertas son exclusivas para suscriptores. Regístrate con tu correo y accede a promociones que no encontrarás en otro lado — sesiones, packs y precios especiales cada mes.</p>
-    <div class="home-of-preview">
-      <div class="home-of-preview-item"><div class="home-of-preview-name">Pack Botox 3 zonas</div><div class="home-of-preview-price">$xxx.xxx</div></div>
-      <div class="home-of-preview-item"><div class="home-of-preview-name">Soprano Ice 6 sesiones</div><div class="home-of-preview-price">$xxx.xxx</div></div>
-      <div class="home-of-preview-item"><div class="home-of-preview-name">EmFusion intro</div><div class="home-of-preview-price">$xx.xxx</div></div>
-    </div>
-    <form class="home-of-form" onsubmit="submitOfertasEmail(event)">
-      <input type="email" class="home-of-input" id="ofertas-email" placeholder="tu@correo.cl" required>
-      <button type="submit" class="home-of-submit">Ver Ofertas →</button>
-    </form>
-    <p class="home-of-legal">Sin spam. Una vez a la semana como máximo.</p>
-  </div>
-</section>
-
-<!-- MEMBRESÍA + PUNTOS -->
-<section id="home-programas">
-  <a href="membresia.html" class="home-prog-block left reveal">
-    <div>
-      <div class="home-prog-eyebrow">Suscripciones Théra</div>
-      <h2 class="home-prog-title">Membresía VIP,<br><em>beneficios reales</em></h2>
-      <p class="home-prog-desc">Desde $29.990/mes. Descuentos en todos los servicios, agendamiento prioritario, acceso a eventos exclusivos y mucho más.</p>
-    </div>
-    <span class="home-prog-cta">Ver planes →</span>
-  </a>
-  <a href="lealtad.html" class="home-prog-block right reveal">
-    <div>
-      <div class="home-prog-eyebrow">Théra Puntos</div>
-      <h2 class="home-prog-title">Cada visita<br><em>te recompensa</em></h2>
-      <p class="home-prog-desc">Acumula puntos con cada servicio, referido y reseña. Canjéalos por tratamientos. Sube de nivel: Plata, Oro y Diamante.</p>
-    </div>
-    <span class="home-prog-cta">Conocer programa →</span>
-  </a>
-</section>
-
-<!-- TESTIMONIOS -->
-<!-- TESTIMONIOS -->
-<section id="testimonios">
-  <div class="testimonios-header reveal">
-    <span class="section-tag">Testimonios</span>
-    <h2 class="section-title">Lo que dicen<br><em>nuestros pacientes</em></h2>
-  </div>
-  <div class="testimonios-grid">
-    <div class="testimonio-card reveal">
-      <div class="stars">★★★★★</div>
-      <blockquote>"Vine con desconfianza porque otros lugares me cobraban el doble. La diferencia de Théra es que notas que el equipo realmente sabe lo que hace — y el ambiente es increíble."</blockquote>
-      <div class="testimonio-author">Valentina M. — Providencia</div>
-    </div>
-    <div class="testimonio-card reveal">
-      <div class="stars">★★★★★</div>
-      <blockquote>"Llevo 3 sesiones de depilación y los resultados son brutales. Además la atención es como ningún otro lugar — te explican todo antes de hacer cualquier cosa."</blockquote>
-      <div class="testimonio-author">Camila R. — Las Condes</div>
-    </div>
-    <div class="testimonio-card reveal">
-      <div class="stars">★★★★★</div>
-      <blockquote>"El botox quedó perfectamente natural. Tenía miedo de quedar congelada pero la doctora fue súper cuidadosa. Ya agendé para el remodelamiento corporal."</blockquote>
-      <div class="testimonio-author">Andrea V. — Ñuñoa</div>
-    </div>
-  </div>
-</section>
-
-<!-- INSTAGRAM -->
-<section id="home-instagram">
-  <div class="home-ig-header reveal">
-    <div class="home-ig-handle">@sensemedspa</div>
-    <h2 class="home-ig-title">Síguenos en Instagram</h2>
-  </div>
-  <div class="home-ig-grid reveal">
-    <div class="home-ig-post"><div class="home-ig-post-inner home-ig-colors" style="background:linear-gradient(145deg,#36381E,#25260F)"></div></div><div class="home-ig-post"><div class="home-ig-post-inner home-ig-colors" style="background:linear-gradient(145deg,#7C7B60,#36381E)"></div></div><div class="home-ig-post"><div class="home-ig-post-inner home-ig-colors" style="background:linear-gradient(145deg,#ADAC90,#7C7B60)"></div></div><div class="home-ig-post"><div class="home-ig-post-inner home-ig-colors" style="background:linear-gradient(145deg,#36381E,#25260F)"></div></div><div class="home-ig-post"><div class="home-ig-post-inner home-ig-colors" style="background:linear-gradient(145deg,#7C7B60,#36381E)"></div></div><div class="home-ig-post"><div class="home-ig-post-inner home-ig-colors" style="background:linear-gradient(145deg,#ADAC90,#7C7B60)"></div></div>
-  </div>
-  <div class="reveal">
-    <a href="https://instagram.com/sensemedspa" target="_blank" class="btn-primary">Seguir @sensemedspa</a>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <!-- CONTÁCTANOS -->
 <section id="contactanos" style="background:var(--obsidian); padding: 100px 5vw;">
   <div style="max-width:900px; margin:0 auto; text-align:center;" class="reveal">
     <span class="section-tag" style="color:var(--gold);">Contáctanos</span>
     <h2 class="section-title" style="color:var(--white); margin: 20px 0 16px;">Estamos aquí<br><em>para ayudarte</em></h2>
-    <p class="section-sub" style="color:rgba(250,247,242,0.6); margin-bottom:56px;">Resuelve tus dudas por el canal que prefieras. Te respondemos en menos de 2 horas hábiles.</p>
-    <div style="display:flex; gap:24px; justify-content:center; flex-wrap:wrap;">
-      <a href="https://wa.me/56988946512?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20tratamientos%20en%20Th%C3%A9ra%20MedSpa" target="_blank" style="display:flex; align-items:center; gap:17px; background:#25D366; color:#fff; text-decoration:none; padding:24px 43px; border-radius:5px; font-family:'DM Sans',sans-serif; font-size:18px; font-weight:400; letter-spacing:1px; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L.057 23.571a.75.75 0 0 0 .93.894l5.898-1.548A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.518-5.166-1.418l-.371-.222-3.844 1.008 1.026-3.735-.242-.385A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-        WhatsApp
-      </a>
-      <a href="/cdn-cgi/l/email-protection#e89f8b87858a8d9aa880879c85898184c68b8785" style="display:flex; align-items:center; gap:17px; background:transparent; color:var(--white); text-decoration:none; padding:24px 43px; border-radius:5px; border:1px solid rgba(250,247,242,0.2); font-family:'DM Sans',sans-serif; font-size:18px; font-weight:400; letter-spacing:1px; transition: border-color 0.2s;" onmouseover="this.style.borderColor='var(--gold)'" onmouseout="this.style.borderColor='rgba(250,247,242,0.2)'">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        <span class="__cf_email__" data-cfemail="8ff8ece0e2edeafdcfe7e0fbe2eee6e3a1ece0e2">[email&#160;protected]</span>
-      </a>
-    </div>
+    <p class="section-sub" style="color:rgba(250,247,242,0.6); margin:0 auto 56px;">Resuelve tus dudas por el canal que prefieras. Te respondemos en menos de 2 horas hábiles.</p>
+    <form class="contacto-form" id="contacto-form" onsubmit="enviarContacto(event)">
+      <div class="contacto-fila">
+        <label class="contacto-campo"><span>Nombre</span><input type="text" name="nombre" required autocomplete="name"></label>
+        <label class="contacto-campo"><span>Correo</span><input type="email" name="correo" required autocomplete="email"></label>
+      </div>
+      <label class="contacto-campo"><span>Teléfono <em>(opcional)</em></span><input type="tel" name="telefono" autocomplete="tel"></label>
+      <label class="contacto-campo"><span>Mensaje</span><textarea name="mensaje" rows="5" required></textarea></label>
+      <input type="text" name="_honey" class="contacto-trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="contacto-enviar">Enviar mensaje</button>
+      <p class="contacto-estado" id="contacto-estado" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 
-<!-- WHATSAPP FLOTANTE -->
-<a href="https://wa.me/56988946512?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20tratamientos%20en%20Th%C3%A9ra%20MedSpa" target="_blank" id="wa-float" style="position:fixed; bottom:32px; right:32px; width:56px; height:56px; background:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 20px rgba(37,211,102,0.4); z-index:9999; transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 28px rgba(37,211,102,0.55)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 4px 20px rgba(37,211,102,0.4)'">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L.057 23.571a.75.75 0 0 0 .93.894l5.898-1.548A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.518-5.166-1.418l-.371-.222-3.844 1.008 1.026-3.735-.242-.385A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-</a>
-<!-- CARRITO -->
-<div class="cart-overlay" id="cart-overlay" onclick="cartClose()"></div>
-<div class="cart-panel" id="cart-panel">
-  <div class="cart-header">
-    <span class="cart-title">Mi carrito</span>
-    <button class="cart-close" onclick="cartClose()">✕</button>
-  </div>
-  <div class="cart-body" id="cart-body"></div>
-</div>
 
 <footer>
   <div class="footer-top">
     <div>
-      <span class="footer-logo">Théra <em>MedSpa</em></span>
+      <img src="/img/logo-thera-footer.svg" class="footer-logo" alt="Théra MedSpa" style="height:40px;width:auto;letter-spacing:0;margin-bottom:24px;">
       <p class="footer-desc">Todos los servicios de medicina estética en un mismo lugar, con ubicaciones convenientes y un precio que tiene sentido.</p>
-    </div>
-    <div class="footer-col">
-      <h5>Tratamientos</h5>
-      <ul>
-        <li><a href="/laser.html">Depilación Láser</a></li>
-        <li><a href="/inyectables.html">Inyectables</a></li>
-        <li><a href="/corporal.html">Rem. Corporal</a></li>
-
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h5>Nosotros</h5>
-      <ul>
-        <li><a href="/quienes-somos.html">Por qué Théra</a></li>
-        <li><a href="/#testimonios">Testimonios</a></li>
-        <li><a href="https://ff.healthatom.io/8VnVsB" target="_blank" rel="noopener">Agendar hora</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h5>Contacto</h5>
-      <p>Las Condes, Santiago<br><br>Lun – Vie: 9:00 – 20:00<br>Sábado: 10:00 – 16:00<br><br>
-      <a href="https://wa.me/56988946512" target="_blank" style="color:var(--gold);text-decoration:none;">+56 9 8894 6512</a><br>
-      <a href="/cdn-cgi/l/email-protection#80f7e3efede2e5f2c0e8eff4ede1e9ecaee3efed" style="color:var(--gold);text-decoration:none;"><span class="__cf_email__" data-cfemail="7c0b1f13111e190e3c141308111d1510521f1311">[email&#160;protected]</span></a></p>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2025 Théra MedSpa. Todos los derechos reservados.</span>
+    <span>© 2025 Théra MedSpa.<br class="solo-movil"> Todos los derechos reservados.</span>
     <div class="footer-social">
-      <a href="#">Instagram</a>
-      <a href="#">TikTok</a>
-      <a href="https://wa.me/56988946512" target="_blank">WhatsApp</a>
+      <a href="mailto:contacto@theramedspa.cl" class="footer-mail">contacto@theramedspa.cl</a>
+      <a href="https://www.instagram.com/theramedspa/" target="_blank" rel="noopener" class="footer-ig" aria-label="Instagram"><svg viewBox="4 3 92 94" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="m50 23.242c-14.754 0-26.758 12.004-26.758 26.758s12.004 26.758 26.758 26.758 26.758-12.004 26.758-26.758-12.004-26.758-26.758-26.758zm0 47.219c-11.285 0-20.461-9.1797-20.461-20.461 0-11.285 9.1797-20.461 20.461-20.461s20.461 9.1797 20.461 20.461-9.1797 20.461-20.461 20.461zm26.758-66.109h-53.516c-9.5469 0-17.312 7.7656-17.312 17.312l-0.003907 56.668c0 9.5469 7.7656 17.312 17.312 17.312h53.516c9.5469 0 17.312-7.7656 17.312-17.312l0.007813-56.664c0-9.5469-7.7695-17.316-17.316-17.316zm11.02 73.98c0 6.0742-4.9453 11.02-11.02 11.02h-53.516c-6.0742 0-11.02-4.9453-11.02-11.02v-56.664c0-6.0742 4.9414-11.02 11.02-11.02h53.516c6.0742 0 11.02 4.9414 11.02 11.02zm-7.6758-60c0.87891 0.88281 1.3867 2.0938 1.3867 3.3359 0 1.2422-0.50391 2.4531-1.3867 3.3359-0.88281 0.88281-2.0938 1.3867-3.3359 1.3867-0.31641 0-0.62891-0.03125-0.92969-0.09375-0.30078-0.0625-0.59766-0.15625-0.88281-0.26953-0.28125-0.125-0.56641-0.26562-0.81641-0.44141-0.25391-0.17188-0.50391-0.36328-0.70703-0.58203-0.88281-0.88281-1.3867-2.0938-1.3867-3.3359 0-0.31641 0.03125-0.61328 0.09375-0.92969 0.046875-0.30078 0.14062-0.59766 0.26562-0.88281 0.10938-0.28125 0.25391-0.55078 0.42578-0.82031 0.17188-0.25 0.375-0.50391 0.59766-0.70703 1.7461-1.7578 4.9102-1.7578 6.6758 0.003906z"/></svg></a>
     </div>
   </div>
+  <img src="/img/logo-thera-grande.svg" class="footer-logo-grande" alt="" aria-hidden="true">
 </footer>
-<!-- WHATSAPP FLOTANTE -->
-<a href="https://wa.me/56988946512?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20tratamientos%20en%20Th%C3%A9ra%20MedSpa" target="_blank" id="wa-float" style="position:fixed; bottom:32px; right:32px; width:56px; height:56px; background:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 20px rgba(37,211,102,0.4); z-index:9999; transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 28px rgba(37,211,102,0.55)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='0 4px 20px rgba(37,211,102,0.4)'">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L.057 23.571a.75.75 0 0 0 .93.894l5.898-1.548A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.518-5.166-1.418l-.371-.222-3.844 1.008 1.026-3.735-.242-.385A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-</a>
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
 <script>
 
   // CURSOR
@@ -2018,11 +1894,6 @@ nav:not(.scrolled) .nav-logo{display:none}
   document.querySelectorAll('a, button, .servicio-card, .concepto-item').forEach(el => {
     el.addEventListener('mouseenter', () => { ring.style.width = '60px'; ring.style.height = '60px'; ring.style.borderColor = 'var(--gold)'; });
     el.addEventListener('mouseleave', () => { ring.style.width = '36px'; ring.style.height = '36px'; ring.style.borderColor = 'var(--gold)'; });
-  });
-
-  // NAV SCROLL
-  window.addEventListener('scroll', () => {
-    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
   });
 
   // MOBILE MENU
@@ -2045,51 +1916,8 @@ nav:not(.scrolled) .nav-logo{display:none}
     event.target.classList.add('active');
   }
 
-  // FORM
-  function submitForm() {
-    const nombre = document.getElementById('f-nombre').value.trim();
-    const telefono = document.getElementById('f-telefono').value.trim();
-    const email = document.getElementById('f-email').value.trim();
-    const servicio = document.getElementById('f-servicio').value;
-    if (!nombre || !telefono || !email || !servicio) {
-      alert('Por favor completa los campos obligatorios: nombre, teléfono, email y tratamiento de interés.');
-      return;
-    }
-    // Aquí podrías integrar Formspree o EmailJS para envío real
-    document.getElementById('contact-form').style.display = 'none';
-    document.getElementById('form-success').style.display = 'block';
-    // WhatsApp fallback
-    const msg = encodeURIComponent(`Hola! Soy ${nombre}, me interesa ${servicio}. Mi email es ${email}.`);
-    setTimeout(() => {
-      window.open(`https://wa.me/56988946512?text=${msg}`, '_blank');
-    }, 1500);
-  }
 
 
-  // POPUP BIENVENIDA
-  function mostrarPopup() {
-    if (localStorage.getItem('sense_popup_visto')) return;
-    document.getElementById('popup-overlay').classList.add('visible');
-  }
-  function cerrarPopup() {
-    document.getElementById('popup-overlay').classList.remove('visible');
-    localStorage.setItem('sense_popup_visto', '1');
-  }
-  function submitPopup(e) {
-    e.preventDefault();
-    const email = document.getElementById('popup-email').value;
-    document.getElementById('popup-form').style.display = 'none';
-    document.getElementById('popup-success').style.display = 'block';
-    localStorage.setItem('sense_popup_visto', '1');
-    // Cierre automático a los 4 segundos
-    setTimeout(cerrarPopup, 4000);
-  }
-  // Mostrar a los 2 segundos
-  setTimeout(mostrarPopup, 2000);
-  // Cerrar al hacer click en el overlay (fuera de la card)
-  document.getElementById('popup-overlay')?.addEventListener('click', function(e) {
-    if (e.target === this) cerrarPopup();
-  });
 
 
   // DROPDOWNS
@@ -2165,18 +1993,132 @@ function submitOfertasEmail(e) {
 }
 
 
-var _cart = JSON.parse(localStorage.getItem('sense_cart')||'[]');
-function cartOpen(){document.getElementById('cart-panel').classList.add('open');document.getElementById('cart-overlay').classList.add('open');renderCart();}
-function cartClose(){document.getElementById('cart-panel').classList.remove('open');document.getElementById('cart-overlay').classList.remove('open');}
-function cartAdd(name,price,id){var ex=_cart.find(function(i){return i.id===id;});if(ex){ex.qty++;}else{_cart.push({id:id,name:name,price:price,qty:1});}localStorage.setItem('sense_cart',JSON.stringify(_cart));updateCartBadge();cartOpen();}
-function cartRemove(id){_cart=_cart.filter(function(i){return i.id!==id;});localStorage.setItem('sense_cart',JSON.stringify(_cart));updateCartBadge();renderCart();}
-function updateCartBadge(){var total=_cart.reduce(function(s,i){return s+i.qty;},0);var badge=document.getElementById('cart-badge');if(badge){badge.textContent=total;badge.style.display=total>0?'flex':'none';}}
-function renderCart(){var body=document.getElementById('cart-body');if(!body)return;if(_cart.length===0){body.innerHTML='<div class="cart-empty"><div class="cart-empty-icon">&#128717;</div><p>Tu carrito está vacío.</p><a href="/tienda.html" class="btn-primary" onclick="cartClose()" style="margin-top:20px;display:inline-block;">Ver tienda</a></div>';return;}var html='',sub=0;_cart.forEach(function(item){sub+=item.price*item.qty;html+='<div class="cart-item"><div class="cart-item-info"><div class="cart-item-name">'+item.name+'</div><div class="cart-item-qty">Cant: '+item.qty+'</div></div><div class="cart-item-right"><div class="cart-item-price">$'+item.price.toLocaleString('es-CL')+'</div><button class="cart-item-remove" onclick="cartRemove(\''+item.id+'\')">&#10005;</button></div></div>';});html+='<div class="cart-subtotal"><span>Subtotal</span><strong>$'+sub.toLocaleString('es-CL')+'</strong></div><a href="/agendar.html" class="btn-primary" style="width:100%;text-align:center;display:block;margin-top:16px;" onclick="cartClose()">Finalizar compra</a>';body.innerHTML=html;}
-document.addEventListener('DOMContentLoaded',function(){updateCartBadge();var cb=document.querySelector('.nav-cart-btn');if(cb)cb.onclick=cartOpen;});
 
 
 (function(){var u=localStorage.getItem('sense_user_name');if(u){var n=u.split(' ')[0];var btn=document.querySelector('.btn-ingresar');if(btn){btn.textContent=n;btn.style.background='rgba(173,172,144,0.12)';btn.style.borderColor='rgba(173,172,144,0.5)';}var mb=document.getElementById('btn-mobile-perfil-text');if(mb)mb.textContent=n;}}());
 
 </script>
+<script>
+// Carruseles sin fin del inicio (Tienda y Testimonios). Cada flecha corre las tarjetas de a una;
+// al pasar la última vuelve la primera y viceversa. Avanzan solos cada 5 s hasta que se usen las flechas.
+function iniciarCarrusel(pista, izq, der) {
+  if (!pista || !izq || !der) return;
+  var moviendo = false;
+  var DUR = '0.5s cubic-bezier(.22,1,.36,1)';
+  function paso() { return pista.firstElementChild.getBoundingClientRect().width + (parseFloat(getComputedStyle(pista).columnGap) || 0); }
+  function alTerminar(fn) {
+    var listo = false;
+    function fin() { if (listo) return; listo = true; pista.removeEventListener('transitionend', fin); fn(); }
+    pista.addEventListener('transitionend', fin);
+    setTimeout(fin, 650);
+  }
+  function siguiente() {
+    if (moviendo) return; moviendo = true;
+    pista.style.transition = 'transform ' + DUR;
+    pista.style.transform = 'translateX(' + (-paso()) + 'px)';
+    alTerminar(function () {
+      pista.style.transition = 'none';
+      pista.appendChild(pista.firstElementChild);
+      pista.style.transform = 'none';
+      moviendo = false;
+    });
+  }
+  function anterior() {
+    if (moviendo) return; moviendo = true;
+    pista.style.transition = 'none';
+    pista.insertBefore(pista.lastElementChild, pista.firstElementChild);
+    pista.style.transform = 'translateX(' + (-paso()) + 'px)';
+    pista.getBoundingClientRect(); // aplicar la posición antes de animar
+    pista.style.transition = 'transform ' + DUR;
+    pista.style.transform = 'none';
+    alTerminar(function () { moviendo = false; });
+  }
+  var auto = setInterval(siguiente, 5000);
+  function detenerAuto() { clearInterval(auto); }
+  der.addEventListener('click', function () { detenerAuto(); siguiente(); });
+  izq.addEventListener('click', function () { detenerAuto(); anterior(); });
+  // Deslizar con el dedo en celular
+  var x0 = null;
+  pista.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  pista.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { detenerAuto(); (dx < 0 ? siguiente : anterior)(); }
+  });
+}
+iniciarCarrusel(document.querySelector('.testi-pista'), document.querySelector('.testi-flecha--izq'), document.querySelector('.testi-flecha--der'));
+</script>
+<script>
+// Caja de contacto: envía el mensaje por correo a Théra usando FormSubmit (formsubmit.co).
+// La primera vez, FormSubmit manda un correo de activación a la casilla de destino.
+function enviarContacto(e) {
+  e.preventDefault();
+  var f = e.target;
+  var estado = document.getElementById('contacto-estado');
+  var boton = f.querySelector('.contacto-enviar');
+  if (f._honey.value) return; // relleno automático de robots
+  boton.disabled = true;
+  boton.textContent = 'Enviando…';
+  estado.textContent = '';
+  fetch('https://formsubmit.co/ajax/marketing@theramedspa.cl', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify({
+      _subject: 'Nuevo mensaje desde la web — ' + f.nombre.value.trim(),
+      _template: 'table',
+      _replyto: f.correo.value.trim(),
+      Nombre: f.nombre.value.trim(),
+      Correo: f.correo.value.trim(),
+      'Teléfono': f.telefono.value.trim() || '—',
+      Mensaje: f.mensaje.value.trim()
+    })
+  })
+    .then(function (r) { return r.json().then(function (d) { if (!r.ok || String(d.success) !== 'true') throw new Error(d.message || 'error'); }); })
+    .then(function () {
+      f.reset();
+      estado.textContent = '¡Gracias! Te responderemos pronto.';
+    })
+    .catch(function () {
+      estado.textContent = 'No pudimos enviar tu mensaje. Inténtalo de nuevo o escríbenos a contacto@theramedspa.cl.';
+    })
+    .finally(function () {
+      boton.disabled = false;
+      boton.textContent = 'Enviar mensaje';
+    });
+}
+function enviarNewsletter(e) {
+  e.preventDefault();
+  var f = e.target;
+  var estado = document.getElementById('newsletter-estado');
+  var boton = f.querySelector('.home-news-btn');
+  if (f._honey.value) return; // relleno automático de robots
+  boton.disabled = true;
+  boton.textContent = 'Enviando…';
+  estado.textContent = '';
+  fetch('https://formsubmit.co/ajax/marketing@theramedspa.cl', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify({
+      _subject: 'Nueva suscripción al newsletter — ' + f.correo.value.trim(),
+      _template: 'table',
+      Correo: f.correo.value.trim(),
+      Origen: 'Newsletter (página de inicio)'
+    })
+  })
+    .then(function (r) { return r.json().then(function (d) { if (!r.ok || String(d.success) !== 'true') throw new Error(d.message || 'error'); }); })
+    .then(function () {
+      f.reset();
+      estado.textContent = '¡Gracias por suscribirte! Pronto recibirás nuestras novedades.';
+    })
+    .catch(function () {
+      estado.textContent = 'No pudimos registrar tu correo. Inténtalo de nuevo.';
+    })
+    .finally(function () {
+      boton.disabled = false;
+      boton.textContent = 'Suscribirme';
+    });
+}
+</script>
+
 </body>
 </html>
